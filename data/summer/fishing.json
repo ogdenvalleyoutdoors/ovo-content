@@ -1,0 +1,76 @@
+{
+  "category": "fishing",
+  "title": "Ogden Valley Lakes, Reservoirs & Blue-Ribbon Streams",
+  "items": [
+    {
+      "id": "pineview-reservoir",
+      "name": "Pineview Reservoir",
+      "water_type": "reservoir",
+      "area": "Huntsville / Eden",
+      "motorized_allowed": true,
+      "species": ["Tiger Muskie", "Black Crappie", "Yellow Perch", "Smallmouth Bass", "Bullhead"],
+      "access_notes": "Shore fishing along Cemetery Point, Middle Inlet, and Windsurfer Beach; boat launches at Cemetery Point, Port Ramp, and Anderson Cove.",
+      "regulations_note": "Check current Utah DWR guidebook for tiger muskie minimum length limits and AIS mussel decontamination rules.",
+      "lat": 41.2580,
+      "lng": -111.8080,
+      "summary": "Warm-water valley fishery famous for trophy tiger muskie, spring crappie runs, and family shoreline perch fishing.",
+      "url": "https://wildlife.utah.gov/hotspots/"
+    },
+    {
+      "id": "causey-reservoir",
+      "name": "Causey Reservoir",
+      "water_type": "reservoir",
+      "area": "South Fork Canyon (East of Huntsville)",
+      "motorized_allowed": false,
+      "species": ["Kokanee Salmon", "Rainbow Trout", "Cutthroat Trout", "Brook Trout"],
+      "access_notes": "Wakeless/non-motorized only; steep carry-down near the dam for kayaks, canoes, and float tubes.",
+      "regulations_note": "Late-summer kokanee salmon spawning runs up the forks draw heavy crowds; verify seasonal kokanee possession closures.",
+      "lat": 41.2917,
+      "lng": -111.5825,
+      "summary": "Scenic canyon reservoir tucked in red-rock forks; premier destination for kayak trolling and float-tube trout fishing.",
+      "url": "https://wildlife.utah.gov/hotspots/"
+    },
+    {
+      "id": "south-fork-ogden-river",
+      "name": "South Fork Ogden River (Huntsville to Causey)",
+      "water_type": "river",
+      "area": "SR-39 Canyon",
+      "motorized_allowed": false,
+      "species": ["Brown Trout", "Rainbow Trout", "Mountain Whitefish"],
+      "access_notes": "Public Forest Service access along SR-39 pullouts and campground corridors between Magpie and Perception Park; respect private pasture boundaries near Huntsville.",
+      "regulations_note": "Check live discharge in live-summer.json (USGS 10137500) during May–June spring runoff.",
+      "lat": 41.2638,
+      "lng": -111.7165,
+      "summary": "Pocket-water freestone trout stream shaded by cottonwoods and box elders along the SR-39 scenic corridor.",
+      "url": "https://wildlife.utah.gov/hotspots/"
+    },
+    {
+      "id": "ogden-river-below-dam",
+      "name": "Ogden River Below Pineview Dam",
+      "water_type": "tailwater",
+      "area": "Ogden Canyon (SR-39)",
+      "motorized_allowed": false,
+      "species": ["Brown Trout", "Rainbow Trout", "Cutthroat Trout"],
+      "access_notes": "Tailwater stretch through Ogden Canyon below Pineview Dam; watch closely for private property signs and high summer irrigation releases.",
+      "regulations_note": "Check live release flows in live-summer.json (USGS 10140100) before wading.",
+      "lat": 41.2536,
+      "lng": -111.8385,
+      "summary": "Cold tailwater fishery fed by Pineview releases with dry-fly and nymphing water down through Ogden Canyon.",
+      "url": "https://wildlife.utah.gov/hotspots/"
+    },
+    {
+      "id": "middle-fork-ogden-river",
+      "name": "Middle Fork Ogden River",
+      "water_type": "creek",
+      "area": "Liberty / Avon Pass",
+      "motorized_allowed": false,
+      "species": ["Bonneville Cutthroat Trout", "Brown Trout"],
+      "access_notes": "Small willow-lined creek upstream of Liberty; best fished in early to mid-summer before late-season low flows.",
+      "regulations_note": "Artificial flies and lures recommended on small headwater stretches.",
+      "lat": 41.3250,
+      "lng": -111.8450,
+      "summary": "Intimate small-stream trout water flowing out of the northern valley hills toward Eden and Pineview.",
+      "url": "https://wildlife.utah.gov/hotspots/"
+    }
+  ]
+}
