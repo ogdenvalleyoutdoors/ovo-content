@@ -1,0 +1,58 @@
+{
+  "category": "equestrian",
+  "title": "Ogden Valley Equestrian Trailheads & Horse Camps",
+  "items": [
+    {
+      "id": "eq-north-fork-park",
+      "name": "North Fork Park Equestrian Staging & Campgrounds",
+      "area": "Liberty",
+      "trailer_parking": true,
+      "overnight_horse_camping": true,
+      "water_available": true,
+      "lat": 41.3585,
+      "lng": -111.9110,
+      "amenities": ["Dedicated horse trailer lot", "Overnight equestrian campsites", "Hitching rails", "Multi-use mountain trails"],
+      "summary": "Primary valley equestrian hub in Liberty offering trailer pull-throughs, overnight horse camping, and miles of shaded mountain trails.",
+      "url": "https://www.webercountyutah.gov/Parks/north-fork/"
+    },
+    {
+      "id": "eq-causey-south-fork",
+      "name": "Causey & South Fork Canyon Horse Trails",
+      "area": "SR-39 East of Huntsville",
+      "trailer_parking": true,
+      "overnight_horse_camping": false,
+      "water_available": false,
+      "lat": 41.2886,
+      "lng": -111.5862,
+      "amenities": ["Forest Service trail access", "Creek crossings", "Canyon overlooks"],
+      "summary": "Backcountry Forest Service trails climbing above Causey Reservoir and the South Fork drainage.",
+      "url": "https://www.fs.usda.gov/uwcnf"
+    },
+    {
+      "id": "eq-monte-cristo-meadows",
+      "name": "Monte Cristo & Ant Flat Summer Horse Trails",
+      "area": "SR-39 High Country",
+      "trailer_parking": true,
+      "overnight_horse_camping": false,
+      "water_available": false,
+      "lat": 41.4589,
+      "lng": -111.5034,
+      "amenities": ["Wide forest road pullouts", "High-elevation meadows", "Cool summer temperatures"],
+      "summary": "High-altitude (~8,900 ft) summer riding through open wildflower meadows and spruce forest along SR-39.",
+      "url": "https://www.fs.usda.gov/uwcnf"
+    },
+    {
+      "id": "eq-art-nord-staging",
+      "name": "Art Nord / Old Snowbasin Road Trailhead",
+      "area": "Huntsville",
+      "trailer_parking": true,
+      "overnight_horse_camping": false,
+      "water_available": false,
+      "lat": 41.2392,
+      "lng": -111.8485,
+      "amenities": ["Gravel turnaround lot", "Wheeler Creek access", "Vault restroom"],
+      "summary": "Multi-use Forest Service trailhead providing canyon horse trail access toward Wheeler Creek and Icebox Canyon.",
+      "url": "https://www.fs.usda.gov/recarea/uwcnf/recarea/?recid=9006"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "category": "snowmobiling",
+  "title": "Ogden Valley & Monte Cristo Snowmobile Trails",
+  "items": [
+    {
+      "id": "monte-cristo-sr39-gate",
+      "name": "Monte Cristo Snowmobile Complex (SR-39 Winter Gate)",
+      "area": "SR-39 East of Huntsville",
+      "groomed": true,
+      "typical_season": "December – April",
+      "parking_notes": "Large plowed Utah State Parks trailhead lot at the SR-39 winter closure gate; Utah OHV/snowmobile registration required.",
+      "lat": 41.3614,
+      "lng": -111.5590,
+      "summary": "Gateway to over 100 miles of groomed trails and open high-country powder bowls across Cache National Forest.",
+      "url": "https://stateparks.utah.gov/activities/snowmobiling/"
+    },
+    {
+      "id": "ant-flat-hardware-connector",
+      "name": "Ant Flat & Curtis Creek Groomed Corridor",
+      "area": "Monte Cristo / Hardware Ridge",
+      "groomed": true,
+      "typical_season": "December – April",
+      "parking_notes": "Accessed via the SR-39 winter trailhead; connects north toward Hardware Ranch and the Logan Canyon trail system.",
+      "lat": 41.3820,
+      "lng": -111.5520,
+      "summary": "High-elevation groomed ridge route linking Monte Cristo north toward Blacksmith Fork and Bear River Range trail networks.",
+      "url": "https://stateparks.utah.gov/activities/snowmobiling/"
+    },
+    {
+      "id": "avon-pass-liberty",
+      "name": "Avon Pass Backcountry Access",
+      "area": "North of Liberty",
+      "groomed": false,
+      "typical_season": "December – March",
+      "parking_notes": "Limited roadside turnaround near the end of plowed county road north of Liberty; ungroomed terrain requiring avalanche gear and beacon.",
+      "lat": 41.3850,
+      "lng": -111.8250,
+      "summary": "Ungroomed backcountry riding corridor climbing from northern Ogden Valley toward Avon Divide.",
+      "url": "https://utahavalanchecenter.org/forecast/ogden"
+    }
+  ]
+}

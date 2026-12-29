@@ -1,0 +1,58 @@
+{
+  "category": "swimming",
+  "title": "Pineview Reservoir Beaches & Swimming Areas",
+  "items": [
+    {
+      "id": "cemetery-point-beach",
+      "name": "Cemetery Point Beach",
+      "area": "Huntsville",
+      "shoreline_type": "sandy-beach",
+      "lifeguard": false,
+      "fee_required": true,
+      "lat": 41.2555,
+      "lng": -111.7732,
+      "amenities": ["Sandy beach", "Buoyed swim zone", "Restrooms", "Picnic tables", "Shade trees"],
+      "summary": "Wide sandy peninsula beach on the Huntsville side of Pineview with a buoyed non-motorized swim area.",
+      "url": "https://www.fs.usda.gov/recarea/uwcnf/recarea/?recid=9008"
+    },
+    {
+      "id": "middle-inlet-beach",
+      "name": "Middle Inlet Beach",
+      "area": "Eden (North Shore)",
+      "shoreline_type": "sandy-beach",
+      "lifeguard": false,
+      "fee_required": true,
+      "lat": 41.2731,
+      "lng": -111.8053,
+      "amenities": ["Gradual sandy entry", "Restrooms", "Picnic tables", "Paved parking"],
+      "summary": "Family-friendly north-shore swimming beach between Eden and Huntsville with gradual shoreline depth.",
+      "url": "https://www.fs.usda.gov/recarea/uwcnf/recarea/?recid=9014"
+    },
+    {
+      "id": "windsurfer-beach-swim",
+      "name": "Windsurfer Beach",
+      "area": "Pineview Dam (SR-39)",
+      "shoreline_type": "sand-and-pebble",
+      "lifeguard": false,
+      "fee_required": true,
+      "lat": 41.2528,
+      "lng": -111.8325,
+      "amenities": ["Grassy lawn", "Restrooms", "Shoreline access"],
+      "summary": "West-end Pineview beach near the dam with grassy picnic lawns and afternoon breezes.",
+      "url": "https://www.fs.usda.gov/recarea/uwcnf/recarea/?recid=9020"
+    },
+    {
+      "id": "anderson-cove-beach",
+      "name": "Anderson Cove Day-Use Beach",
+      "area": "South Shore (SR-39)",
+      "shoreline_type": "sandy-cove",
+      "lifeguard": false,
+      "fee_required": true,
+      "lat": 41.2475,
+      "lng": -111.8160,
+      "amenities": ["Protected cove", "Restrooms", "Picnic sites", "Campground access"],
+      "summary": "Sheltered south-shore swimming cove tucked off SR-39 next to Anderson Cove Campground.",
+      "url": "https://www.fs.usda.gov/recarea/uwcnf/recarea/?recid=9004"
+    }
+  ]
+}

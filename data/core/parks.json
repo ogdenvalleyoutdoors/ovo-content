@@ -1,0 +1,66 @@
+{
+  "category": "parks",
+  "title": "Ogden Valley Community & County Parks",
+  "items": [
+    {
+      "id": "park-huntsville-town",
+      "name": "Huntsville Town Park",
+      "operator": "Huntsville Town",
+      "area": "Huntsville",
+      "fee_required": false,
+      "lat": 41.2606,
+      "lng": -111.7689,
+      "amenities": ["Covered pavilion", "Playground", "Pickleball & tennis courts", "Ball diamonds", "Restrooms", "Winter community ice rink"],
+      "summary": "Historic central square park in Huntsville hosting community celebrations, summer concerts, sports courts, and the winter volunteer ice rink.",
+      "url": "https://www.huntsvilletown.com"
+    },
+    {
+      "id": "park-eden",
+      "name": "Eden Park",
+      "operator": "Ogden Valley Parks Service Area",
+      "area": "Eden",
+      "fee_required": false,
+      "lat": 41.3005,
+      "lng": -111.8125,
+      "amenities": ["Picnic bowery", "Playground", "Open lawn", "Restrooms"],
+      "summary": "Neighborhood park in the heart of Eden with shaded picnic tables, playground equipment, and open turf.",
+      "url": "https://www.webercountyutah.gov"
+    },
+    {
+      "id": "park-liberty",
+      "name": "Liberty Park",
+      "operator": "Ogden Valley Parks Service Area",
+      "area": "Liberty",
+      "fee_required": false,
+      "lat": 41.3328,
+      "lng": -111.8635,
+      "amenities": ["Covered pavilion", "Playground", "Open field", "Mountain views"],
+      "summary": "Community gathering park in Liberty beneath Ben Lomond Peak with pavilion and family play areas.",
+      "url": "https://www.webercountyutah.gov"
+    },
+    {
+      "id": "park-north-fork",
+      "name": "North Fork Park",
+      "operator": "Weber County Parks & Recreation",
+      "area": "Liberty",
+      "fee_required": true,
+      "lat": 41.3562,
+      "lng": -111.9085,
+      "amenities": ["Trails", "Campgrounds", "Group boweries", "International Dark Sky Park", "Winter Nordic & snowshoe trails"],
+      "summary": "2,500-acre Weber County mountain park offering four-season trails, camping, and certified Dark Sky stargazing.",
+      "url": "https://www.webercountyutah.gov/Parks/north-fork/"
+    },
+    {
+      "id": "park-weber-memorial",
+      "name": "Weber Memorial Park",
+      "operator": "Weber County Parks & Recreation",
+      "area": "South Fork Canyon (SR-39)",
+      "fee_required": true,
+      "lat": 41.2785,
+      "lng": -111.6180,
+      "amenities": ["Group pavilions", "South Fork stream access", "Shaded picnic sites", "Restrooms"],
+      "summary": "Canyon park along the South Fork Ogden River near Causey Reservoir ideal for group picnics and stream-side day trips.",
+      "url": "https://www.webercountyutah.gov/Parks/"
+    }
+  ]
+}

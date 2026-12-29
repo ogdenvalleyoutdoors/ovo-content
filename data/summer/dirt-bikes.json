@@ -1,0 +1,42 @@
+{
+  "category": "dirt-bikes",
+  "title": "Ogden Valley & Cache National Forest Dirt Bike Trails",
+  "items": [
+    {
+      "id": "moto-monte-cristo-curtis",
+      "name": "Monte Cristo & Curtis Creek Motorized Trail System",
+      "area": "SR-39 / Ant Flat",
+      "trail_class": "singletrack-and-two-track",
+      "typical_season": "Late June – October",
+      "requirements": "Current Utah OHV registration, street-legal or green-sticker compliance, and USFS-approved spark arrestor.",
+      "lat": 41.4320,
+      "lng": -111.5350,
+      "summary": "Extensive high-country network of motorized singletrack and forest two-track trails accessed off SR-39 and Ant Flat Road after snowmelt.",
+      "url": "https://www.fs.usda.gov/uwcnf"
+    },
+    {
+      "id": "moto-dock-flat-hardware",
+      "name": "Dock Flat & Hardware Ridge Motorized Routes",
+      "area": "Ant Flat Road (North of SR-39)",
+      "trail_class": "two-track-and-forest-roads",
+      "typical_season": "June – October",
+      "requirements": "Stay strictly on designated open routes shown on the Uinta-Wasatch-Cache Motor Vehicle Use Map (MVUM).",
+      "lat": 41.3820,
+      "lng": -111.5520,
+      "summary": "High-elevation timber and sagebrush riding routes connecting north from Monte Cristo toward Blacksmith Fork Canyon.",
+      "url": "https://recreation.utah.gov/off-highway-vehicles/"
+    },
+    {
+      "id": "moto-western-foothills-notice",
+      "name": "Western Ogden Valley Foothills (Non-Motorized Notice)",
+      "area": "Liberty / Eden / Snowbasin Foothills",
+      "trail_class": "closed-to-motorcycles",
+      "typical_season": "Year-round closure",
+      "requirements": "Motorcycles and e-motos are prohibited on North Fork Park, Skyline, Wheeler Creek, and Green Pond trails.",
+      "lat": 41.3100,
+      "lng": -111.8800,
+      "summary": "Advisory reminder that western valley foothill singletrack systems are non-motorized; stage at Monte Cristo / SR-39 for dirt bike riding.",
+      "url": "https://www.fs.usda.gov/uwcnf"
+    }
+  ]
+}

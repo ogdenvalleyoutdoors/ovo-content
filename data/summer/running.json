@@ -1,0 +1,58 @@
+{
+  "category": "running",
+  "title": "Ogden Valley Trail & Road Running Routes",
+  "items": [
+    {
+      "id": "run-huntsville-valley-loop",
+      "name": "Huntsville Town & Monastery Rural Road Loop",
+      "run_type": "road-running",
+      "area": "Huntsville",
+      "distance_miles": 6.5,
+      "elevation_gain_ft": 240,
+      "surface": "Paved country roads",
+      "lat": 41.2608,
+      "lng": -111.7682,
+      "summary": "Flat, scenic rural loop starting at Huntsville Town Park and winding past open valley pastures and historic farmsteads.",
+      "url": "https://www.huntsvilletown.com"
+    },
+    {
+      "id": "run-wheeler-icebox",
+      "name": "Wheeler Creek & Icebox Canyon Loop",
+      "run_type": "trail-running",
+      "area": "Huntsville",
+      "distance_miles": 5.4,
+      "elevation_gain_ft": 940,
+      "surface": "Dirt singletrack",
+      "lat": 41.2392,
+      "lng": -111.8485,
+      "summary": "Shaded canyon singletrack run along Wheeler Creek with runnable grades and cool morning temperatures.",
+      "url": "https://www.fs.usda.gov/recarea/uwcnf/recarea/?recid=9006"
+    },
+    {
+      "id": "run-north-fork-loops",
+      "name": "North Fork Park Trail Loops",
+      "run_type": "trail-running",
+      "area": "Liberty",
+      "distance_miles": 6.4,
+      "elevation_gain_ft": 1050,
+      "surface": "Dirt singletrack & doubletrack",
+      "lat": 41.3562,
+      "lng": -111.9085,
+      "summary": "Customizable dirt loops in Liberty's North Fork Park ranging from 3-mile gentle grades to 10-mile ridge climbs.",
+      "url": "https://www.webercountyutah.gov/Parks/north-fork/"
+    },
+    {
+      "id": "run-skyline-ben-lomond",
+      "name": "Skyline Trail to Ben Lomond Peak",
+      "run_type": "mountain-running",
+      "area": "North Ogden Divide / Liberty",
+      "distance_miles": 11.2,
+      "elevation_gain_ft": 3550,
+      "surface": "Rocky mountain singletrack",
+      "lat": 41.3098,
+      "lng": -111.8845,
+      "summary": "Premier high-elevation ridge run climbing from North Ogden Divide to the 9,712-foot summit of Ben Lomond.",
+      "url": "https://www.fs.usda.gov/recarea/uwcnf/recarea/?recid=9024"
+    }
+  ]
+}

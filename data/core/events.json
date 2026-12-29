@@ -1,0 +1,62 @@
+{
+  "category": "events",
+  "title": "Ogden Valley Outdoors & Community Events Calendar",
+  "items": [
+    {
+      "id": "evt-huntsville-snowflake-ball-2026",
+      "title": "Huntsville Town Snowflake Ball",
+      "season": "winter",
+      "date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "time": "7:00 PM – 10:30 PM",
+      "location": "Huntsville Town Hall / Park",
+      "area": "Huntsville",
+      "lat": 41.2606,
+      "lng": -111.7689,
+      "summary": "Annual New Year's Eve community celebration in Huntsville featuring a 10:00 PM Mountain Time countdown.",
+      "url": "https://www.ogdenvalleynews.com"
+    },
+    {
+      "id": "evt-winter-nordic-grooming",
+      "title": "Ogden Nordic Winter Trail Season",
+      "season": "winter",
+      "date": "2026-12-15",
+      "end_date": "2027-03-31",
+      "time": "Daily Daylight Hours",
+      "location": "North Fork Park (Ogden Nordic)",
+      "area": "Liberty",
+      "lat": 41.3562,
+      "lng": -111.9085,
+      "summary": "Groomed cross-country skiing, snowshoeing, and fat-biking trails at North Fork Park throughout the winter snow season.",
+      "url": "https://ogdennordic.com"
+    },
+    {
+      "id": "evt-pineview-boating-opener",
+      "title": "Pineview Reservoir Spring Launch & AIS Inspection Season",
+      "season": "summer",
+      "date": "2027-05-01",
+      "end_date": "2027-09-30",
+      "time": "Daily Ramp Hours",
+      "location": "Cemetery Point, Port Ramp & Anderson Cove",
+      "area": "Huntsville / Eden",
+      "lat": 41.2553,
+      "lng": -111.7738,
+      "summary": "Primary boating and paddling season on Pineview Reservoir; mandatory Utah AIS mussel inspections apply for all watercraft.",
+      "url": "https://stdofthesea.utah.gov"
+    },
+    {
+      "id": "evt-huntsville-4th-of-july",
+      "title": "Huntsville Fourth of July Celebration & Fireworks",
+      "season": "summer",
+      "date": "2027-07-04",
+      "end_date": "2027-07-04",
+      "time": "All Day",
+      "location": "Huntsville Town Park",
+      "area": "Huntsville",
+      "lat": 41.2606,
+      "lng": -111.7689,
+      "summary": "Annual Ogden Valley Independence Day tradition featuring morning fun run, parade, park activities, and evening fireworks.",
+      "url": "https://www.huntsvilletown.com"
+    }
+  ]
+}

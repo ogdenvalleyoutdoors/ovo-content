@@ -1,0 +1,81 @@
+{
+  "category": "bicycling",
+  "title": "Ogden Valley Mountain Biking & Road Cycling",
+  "items": [
+    {
+      "id": "bike-north-fork-network",
+      "name": "North Fork Park Singletrack Network",
+      "ride_type": "mountain-biking",
+      "area": "Liberty",
+      "difficulty": "intermediate",
+      "distance_miles": 12.0,
+      "elevation_gain_ft": 1400,
+      "surface": "Dirt singletrack",
+      "ebike_allowed": false,
+      "lat": 41.3562,
+      "lng": -111.9085,
+      "summary": "Connected cross-country singletrack loops (Mule Ear, Cutler Ridge, and foothills) through shaded maple and aspen groves.",
+      "url": "https://www.webercountyutah.gov/Parks/north-fork/"
+    },
+    {
+      "id": "bike-green-pond-sardine",
+      "name": "Green Pond & Sardine Peak Loop",
+      "ride_type": "mountain-biking",
+      "area": "Huntsville / SR-167",
+      "difficulty": "intermediate",
+      "distance_miles": 6.2,
+      "elevation_gain_ft": 1180,
+      "surface": "Dirt singletrack",
+      "ebike_allowed": false,
+      "lat": 41.2248,
+      "lng": -111.8492,
+      "summary": "Flowy alpine singletrack off Trappers Loop Road with sustained climbs and panoramic Pineview overlooks.",
+      "url": "https://www.fs.usda.gov/uwcnf"
+    },
+    {
+      "id": "bike-wheeler-art-nord",
+      "name": "Wheeler Creek & Art Nord Trail System",
+      "ride_type": "mountain-biking",
+      "area": "Huntsville",
+      "difficulty": "intermediate",
+      "distance_miles": 8.5,
+      "elevation_gain_ft": 1350,
+      "surface": "Dirt singletrack",
+      "ebike_allowed": false,
+      "lat": 41.2392,
+      "lng": -111.8485,
+      "summary": "Creekside canyon climbs and fast descents connecting Old Snowbasin Road with Snowbasin mid-mountain trails.",
+      "url": "https://www.fs.usda.gov/recarea/uwcnf/recarea/?recid=9006"
+    },
+    {
+      "id": "bike-pineview-road-loop",
+      "name": "Pineview Reservoir Perimeter Road Loop",
+      "ride_type": "road-cycling",
+      "area": "Huntsville / Eden / SR-39",
+      "difficulty": "easy-moderate",
+      "distance_miles": 17.2,
+      "elevation_gain_ft": 640,
+      "surface": "Paved road",
+      "ebike_allowed": true,
+      "lat": 41.2606,
+      "lng": -111.7689,
+      "summary": "Scenic paved loop circling Pineview Reservoir through Huntsville, Eden, and the dam; ride early morning for lighter summer boat traffic.",
+      "url": "https://www.udot.utah.gov"
+    },
+    {
+      "id": "bike-trappers-snowbasin-climb",
+      "name": "Trappers Loop to Snowbasin Road Climb",
+      "ride_type": "road-cycling",
+      "area": "Huntsville / SR-167 & SR-226",
+      "difficulty": "strenuous",
+      "distance_miles": 14.0,
+      "elevation_gain_ft": 1680,
+      "surface": "Paved highway with shoulder",
+      "ebike_allowed": true,
+      "lat": 41.2450,
+      "lng": -111.7950,
+      "summary": "Sustained mountain road climb from Huntsville up Trappers Loop (SR-167) and Snowbasin Road (SR-226).",
+      "url": "https://www.udot.utah.gov"
+    }
+  ]
+}

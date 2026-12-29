@@ -1,0 +1,54 @@
+{
+  "category": "hunting",
+  "title": "Ogden Valley Public Hunting Units & Access Rules",
+  "items": [
+    {
+      "id": "hunt-ogden-unit-3",
+      "name": "Ogden Unit (#3) — Cache National Forest",
+      "area": "Surrounding Ogden Valley Mountains",
+      "species": ["Mule Deer", "Rocky Mountain Elk", "Forest Grouse", "Wild Turkey"],
+      "access_type": "public-usfs",
+      "lat": 41.3450,
+      "lng": -111.7200,
+      "regulations_note": "Utah DWR hunting license and unit/general-season permit required; verify archery, muzzleloader, and rifle dates in the current Utah Big Game Guidebook.",
+      "summary": "Public Uinta-Wasatch-Cache National Forest lands ringing Ogden Valley, accessed via SR-39, Causey, and high-elevation forest roads.",
+      "url": "https://wildlife.utah.gov/hunting/main-hunting-page.html"
+    },
+    {
+      "id": "hunt-hardware-wma",
+      "name": "Hardware Wildlife Management Area (WMA)",
+      "area": "Blacksmith Fork / Ant Flat Road",
+      "species": ["Elk", "Mule Deer", "Upland Game"],
+      "access_type": "public-wma",
+      "lat": 41.3965,
+      "lng": -111.5680,
+      "regulations_note": "Subject to seasonal winter closures protecting wintering elk herds; check Utah DWR WMA rules before entering.",
+      "summary": "State-managed wildlife habitat north of Monte Cristo offering seasonal public hunting access.",
+      "url": "https://wildlife.utah.gov/hardware-wma.html"
+    },
+    {
+      "id": "hunt-monte-cristo-high-country",
+      "name": "Monte Cristo High-Country Public Lands",
+      "area": "SR-39 East",
+      "species": ["Mule Deer", "Elk", "Dusky & Ruffed Grouse"],
+      "access_type": "public-usfs",
+      "lat": 41.4550,
+      "lng": -111.5150,
+      "regulations_note": "SR-39 typically closes for winter snow in November; plan early-season and October hunts around fall weather windows.",
+      "summary": "High-elevation aspen and conifer terrain along the eastern rim of the Ogden Valley drainage.",
+      "url": "https://wildlife.utah.gov/hunting/main-hunting-page.html"
+    },
+    {
+      "id": "hunt-valley-private-land-advisory",
+      "name": "Ogden Valley Floor & Shoreline Boundary Advisory",
+      "area": "Eden / Liberty / Huntsville",
+      "species": ["Waterfowl", "Upland", "Big Game"],
+      "access_type": "private-permission-required",
+      "lat": 41.2750,
+      "lng": -111.8000,
+      "regulations_note": "Most agricultural fields, river bottoms, and Pineview shoreline parcels are private property; written landowner permission and municipal firearm discharge setbacks apply.",
+      "summary": "Boundary reminder to verify parcel ownership on Utah DWR Walk-In Access maps before hunting lower-valley areas.",
+      "url": "https://wildlife.utah.gov/walkinaccess.html"
+    }
+  ]
+}
