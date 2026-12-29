@@ -1,0 +1,53 @@
+{
+  "updated_utc": "2026-12-29T13:47:33Z",
+  "pineview": {
+    "status": "stale",
+    "error": "The read operation timed out",
+    "ramps": [
+      {
+        "id": "cemetery-point",
+        "name": "Cemetery Point",
+        "status": "unknown",
+        "note": "Elevation data unavailable"
+      },
+      {
+        "id": "port-ramp",
+        "name": "Port Ramp (Huntsville)",
+        "status": "unknown",
+        "note": "Elevation data unavailable"
+      },
+      {
+        "id": "anderson-cove",
+        "name": "Anderson Cove",
+        "status": "unknown",
+        "note": "Elevation data unavailable"
+      },
+      {
+        "id": "spring-creek",
+        "name": "Spring Creek (Non-Motorized)",
+        "status": "unknown",
+        "note": "Elevation data unavailable"
+      }
+    ]
+  },
+  "streams": {
+    "south_fork_ogden": {
+      "site_id": "10137500",
+      "name": "South Fork Ogden River near Huntsville",
+      "discharge_cfs": 23.0,
+      "gage_height_ft": 1.07,
+      "recorded_at": "2026-12-29T05:15:00.000-07:00",
+      "status": "ok"
+    },
+    "ogden_river_below_pineview": {
+      "site_id": "10140100",
+      "name": "Ogden River below Pineview Dam",
+      "discharge_cfs": 8.56,
+      "gage_height_ft": 1.23,
+      "recorded_at": "2026-12-29T05:30:00.000-07:00",
+      "status": "ok"
+    }
+  },
+  "advisories": [],
+  "trail_alerts": []
+}
