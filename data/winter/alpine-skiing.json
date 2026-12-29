@@ -1,0 +1,42 @@
+{
+  "category": "alpine-skiing",
+  "title": "Ogden Valley Alpine Ski & Snowboard Resorts",
+  "items": [
+    {
+      "id": "snowbasin",
+      "name": "Snowbasin Resort",
+      "area": "Huntsville (SR-226)",
+      "night_skiing": false,
+      "typical_season": "Late November – April",
+      "lat": 41.2160,
+      "lng": -111.8569,
+      "amenities": ["Gondolas & high-speed lifts", "Day lodges & dining", "Rentals & ski school", "Terrain parks", "Live webcams"],
+      "summary": "Full-service alpine mountain resort off Trappers Loop and Snowbasin Road (SR-226) featuring gondola access, steep bowls, groomed cruisers, and day lodges.",
+      "url": "https://www.snowbasin.com"
+    },
+    {
+      "id": "powder-mountain",
+      "name": "Powder Mountain",
+      "area": "Eden (SR-158)",
+      "night_skiing": true,
+      "typical_season": "December – April",
+      "lat": 41.3790,
+      "lng": -111.7803,
+      "amenities": ["Chairlifts & surface lifts", "Night skiing (Sundown)", "Powder Country & cat terrain", "Lodges & rentals", "Live webcams"],
+      "summary": "High-elevation resort above Eden known for expansive natural snow terrain, powder bowls, and night skiing at Sundown.",
+      "url": "https://www.powdermountain.com"
+    },
+    {
+      "id": "nordic-valley",
+      "name": "Nordic Valley Ski Resort",
+      "area": "Eden",
+      "night_skiing": true,
+      "typical_season": "December – March",
+      "lat": 41.3104,
+      "lng": -111.8647,
+      "amenities": ["High-speed lift & beginner lifts", "Extensive night skiing", "Rentals & lessons", "Base lodge", "Live webcams"],
+      "summary": "Family-friendly alpine ski and snowboard hill in Eden offering approachable groomers, progression terrain, and night skiing under the lights.",
+      "url": "https://www.nordicvalley.ski"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "category": "nordic-skiing",
+  "title": "Ogden Valley Cross-Country Skiing & Snowshoeing",
+  "items": [
+    {
+      "id": "ogden-nordic",
+      "name": "Ogden Nordic at North Fork Park",
+      "area": "Liberty",
+      "groomed": true,
+      "disciplines": ["Classic cross-country", "Skate skiing", "Snowshoeing", "Fat biking"],
+      "typical_season": "December – March",
+      "fee_required": true,
+      "lat": 41.3562,
+      "lng": -111.9085,
+      "amenities": ["Groomed trail loops", "Yurt warming center", "Equipment rentals", "Dedicated snowshoe trails", "Live webcam"],
+      "summary": "Community-run Nordic center inside Weber County's North Fork Park offering groomed classic and skate tracks, separate snowshoe loops, and weekend rentals.",
+      "url": "https://ogdennordic.com"
+    },
+    {
+      "id": "nordic-art-nord-wheeler",
+      "name": "Art Nord & Wheeler Creek Winter Trails",
+      "area": "Huntsville (Old Snowbasin Rd)",
+      "groomed": false,
+      "disciplines": ["Backcountry Nordic", "Snowshoeing"],
+      "typical_season": "December – April",
+      "fee_required": false,
+      "lat": 41.2392,
+      "lng": -111.8485,
+      "amenities": ["Plowed Forest Service trailhead", "Vault restroom", "Shaded canyon trails"],
+      "summary": "Wooded U.S. Forest Service canyon trails off Old Snowbasin Road popular for snowshoeing and ungroomed cross-country touring.",
+      "url": "https://www.fs.usda.gov/recarea/uwcnf/recarea/?recid=9006"
+    },
+    {
+      "id": "nordic-green-pond",
+      "name": "Green Pond Winter Trailhead",
+      "area": "Huntsville (SR-167)",
+      "groomed": false,
+      "disciplines": ["Backcountry Nordic", "Snowshoeing"],
+      "typical_season": "December – April",
+      "fee_required": false,
+      "lat": 41.2248,
+      "lng": -111.8492,
+      "amenities": ["Highway pullout parking", "Forest Service singletrack"],
+      "summary": "Trappers Loop Road trailhead accessing rolling aspen and fir snowshoe and ski-touring routes toward Sardine Peak.",
+      "url": "https://www.fs.usda.gov/uwcnf"
+    },
+    {
+      "id": "nordic-monte-cristo-sr39",
+      "name": "Monte Cristo / SR-39 Winter Gate Corridor",
+      "area": "SR-39 East of Huntsville",
+      "groomed": false,
+      "disciplines": ["Backcountry Nordic", "Snowshoeing"],
+      "typical_season": "December – April",
+      "fee_required": false,
+      "lat": 41.3614,
+      "lng": -111.5590,
+      "amenities": ["Large plowed State Parks lot", "Restrooms", "High-elevation snowpack"],
+      "summary": "High-country winter access at the SR-39 seasonal closure gate for deep-snow touring and snowshoeing; share the corridor safely with snowmobile traffic.",
+      "url": "https://www.fs.usda.gov/uwcnf"
+    }
+  ]
+}
