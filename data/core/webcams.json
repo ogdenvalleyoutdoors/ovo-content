@@ -1,0 +1,111 @@
+{
+  "snowbasin": [
+    {
+      "name": "Needles",
+      "type": "hls",
+      "url": "https://b15.hdrelay.com/camera/1b6ed87c-f919-4e59-b9cc-7480e3ca31c3/relay/playlist.m3u8",
+      "poster": "https://b15.hdrelay.com/camera/1b6ed87c-f919-4e59-b9cc-7480e3ca31c3/snapshot"
+    },
+    {
+      "name": "Middle Bowl Base",
+      "type": "hls",
+      "url": "https://b15.hdrelay.com/camera/62101a0b8db58d080b9eac83/relay/playlist.m3u8",
+      "poster": "https://b15.hdrelay.com/camera/62101a0b8db58d080b9eac83/snapshot"
+    },
+    {
+      "name": "Wildcat Base",
+      "type": "hls",
+      "url": "https://b15.hdrelay.com/camera/61e1c2e0faf0bf0b5629ac59/relay/playlist.m3u8",
+      "poster": "https://b15.hdrelay.com/camera/61e1c2e0faf0bf0b5629ac59/snapshot"
+    },
+    {
+      "name": "Top of DeMoisy",
+      "type": "hls",
+      "url": "https://b15.hdrelay.com/camera/64cd66793523045919f02c58/relay/playlist.m3u8",
+      "poster": "https://b15.hdrelay.com/camera/64cd66793523045919f02c58/snapshot"
+    },
+    {
+      "name": "Base Area",
+      "type": "hls",
+      "url": "https://b15.hdrelay.com/camera/621944828db58d080b9eac8b/relay/playlist.m3u8",
+      "poster": "https://b15.hdrelay.com/camera/621944828db58d080b9eac8b/snapshot"
+    },
+    {
+      "name": "Strawberry Patio",
+      "type": "hls",
+      "url": "https://b15.hdrelay.com/camera/65652b36eb0e282336694064/relay/playlist.m3u8",
+      "poster": "https://b15.hdrelay.com/camera/65652b36eb0e282336694064/snapshot"
+    },
+    {
+      "name": "Earl's Plaza",
+      "type": "hls",
+      "url": "https://b15.hdrelay.com/camera/6192dd615233cdcad76d7dba/relay/playlist.m3u8",
+      "poster": "https://b15.hdrelay.com/camera/6192dd615233cdcad76d7dba/snapshot"
+    }
+  ],
+  "powder_mountain": [
+    {
+      "name": "Snow Stake",
+      "type": "mp4",
+      "url": "https://storage.googleapis.com/prism-cam-00107/running/00107_timelapse_1080.mp4",
+      "poster": "https://storage.googleapis.com/prism-cam-00107/1080-watermark.jpg"
+    },
+    {
+      "name": "Village Base",
+      "type": "mp4",
+      "url": "https://storage.googleapis.com/prism-cam-00108/running/00108_timelapse_1080.mp4",
+      "poster": "https://storage.googleapis.com/prism-cam-00108/1080-watermark.jpg"
+    },
+    {
+      "name": "Lightning Ridge",
+      "type": "mp4",
+      "url": "https://storage.googleapis.com/prism-cam-00109/running/00109_timelapse_1080.mp4",
+      "poster": "https://storage.googleapis.com/prism-cam-00109/360.jpg"
+    },
+    {
+      "name": "Paradise",
+      "type": "mp4",
+      "url": "https://storage.googleapis.com/prism-cam-00112/running/00112_timelapse_1080.mp4",
+      "poster": "https://storage.googleapis.com/prism-cam-00112/360.jpg"
+    },
+    {
+      "name": "Timberline",
+      "type": "mp4",
+      "url": "https://storage.googleapis.com/prism-cam-00113/running/00113_timelapse_1080.mp4",
+      "poster": "https://storage.googleapis.com/prism-cam-00113/360.jpg"
+    }
+  ],
+  "nordic_valley": [
+    {
+      "name": "Base Area (5,440')",
+      "type": "iframe",
+      "url": "https://www.youtube.com/embed/Pkcqc6t4Tmg?rel=0&autoplay=1&mute=1"
+    }
+  ],
+  "ogden_nordic": [
+    {
+      "name": "South Entrance Trail Cam",
+      "type": "iframe",
+      "url": "https://g1.ipcamlive.com/player/player.php?alias=656a90a9d8f05",
+      "poster": "https://g1.ipcamlive.com/player/snapshot.php?alias=656a90a9d8f05"
+    },
+    {
+      "name": "Parking Lot Webcam",
+      "type": "iframe",
+      "url": "https://g1.ipcamlive.com/player/player.php?alias=656a871728f9a",
+      "poster": "https://g1.ipcamlive.com/player/snapshot.php?alias=656a871728f9a"
+    },
+    {
+      "name": "Overflow Parking Lot Webcam",
+      "type": "iframe",
+      "url": "https://g1.ipcamlive.com/player/player.php?alias=6861a3b5a51f7",
+      "poster": "https://g1.ipcamlive.com/player/snapshot.php?alias=6861a3b5a51f7"
+    },
+    {
+      "name": "Snow Stake & Temp",
+      "type": "iframe",
+      "url": "https://g1.ipcamlive.com/player/player.php?alias=675b08744d9f1",
+      "poster": "https://g1.ipcamlive.com/player/snapshot.php?alias=675b08744d9f1"
+    }
+  ]
+}
