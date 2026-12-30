@@ -3,7 +3,7 @@
  * Hosted at: https://ogdenvalleyoutdoors.github.io/ovo-content/assets/js/ovo-config.js
  */
 
-const OVO_CONFIG_VERSION = "2026.12.29b";
+const OVO_CONFIG_VERSION = "2026.12.30";
 const OVO_BASE_URL = "https://ogdenvalleyoutdoors.github.io/ovo-content";
 const OVO_SITE_URL = "https://ogdenvalleyoutdoors.com";
 
@@ -23,7 +23,7 @@ const OVO_FEEDS = {
 
   // Winter Live Conditions & Layers
   liveWinter: `${OVO_BASE_URL}/data/winter/live-winter.json`,
-  skiOverrides: `${OVO_BASE_URL}/data/winter/ski-overrides.json`,
+  winterOverrides: `${OVO_BASE_URL}/data/winter/winter-overrides.json`,
   pistes: `${OVO_BASE_URL}/data/winter/pistes.json`,
 
   // Summer Live Hydrology & Overrides
