@@ -1,0 +1,55 @@
+name: Update OVO Core & Winter Data
+
+on:
+  workflow_dispatch:
+    inputs:
+      skip_winter:
+        description: "Skip winter resort/SNOTEL scrapes (UDOT & TomTom only)"
+        required: false
+        default: "false"
+        type: choice
+        options:
+          - "false"
+          - "true"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ovo-ski-data-update
+  cancel-in-progress: false
+
+jobs:
+  fetch-data:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Run UDOT, TomTom & Winter fetcher
+        env:
+          UDOT_API_KEY: ${{ secrets.UDOT_API_KEY }}
+          WU_API_KEY: ${{ secrets.WU_API_KEY }}
+          TOMTOM_API_KEY: ${{ secrets.TOMTOM_API_KEY }}
+          SKIP_WINTER: ${{ inputs.skip_winter || 'false' }}
+        run: python scripts/update_ski_data.py
+
+      - name: Commit updated JSON
+        run: |
+          git config user.name "OVO Data Bot"
+          git config user.email "actions@github.com"
+          git add data/core/udot.json data/winter/live-winter.json
+          if ! git diff --staged --quiet; then
+            git commit -m "Update live UDOT & winter data"
+            git pull --rebase
+            git push
+          fi
