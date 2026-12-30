@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-30T22:17:59.256607+00:00",
+  "updated_utc": "2026-12-30T22:20:37.035259+00:00",
   "udot": {
     "cameras": [
       {
@@ -5633,7 +5633,7 @@
         "name": "I-15 SB @ Milepost 246.48, STQ",
         "roadway": "I-15",
         "messages": [
-          "TIME TO\nNEPHI\t18min\nST GEORGE\t3hr 5min"
+          "TIME TO\nNEPHI\t17min\nST GEORGE\t3hr 8min"
         ],
         "lat": 39.997945,
         "lon": -111.763864
@@ -5953,7 +5953,7 @@
         "name": "I-80 WB @ MP 105.5, SL",
         "roadway": "I-80",
         "messages": [
-          "TIME TO\nTOOELE\t10min\nWENDOVER\t1hr 21min"
+          "TIME TO\nTOOELE\t10min\nWENDOVER\t1hr 22min"
         ],
         "lat": 40.757853,
         "lon": -112.168192
@@ -6443,8 +6443,8 @@
         "name": "I-80 EB @ Jeremy Ranch / MP 142.61, SU",
         "roadway": "I-80",
         "messages": [
-          "TO PARK CITY SR248\nVIA KIMBALL JCT\n9min",
-          "TO PARK CITY SR248\nVIA US-40\n12min"
+          "TO PARK CITY SR248\nVIA KIMBALL JCT\n11min",
+          "TO PARK CITY SR248\nVIA US-40\n13min"
         ],
         "lat": 40.744542,
         "lon": -111.563208
@@ -8570,7 +8570,7 @@
         "is_full_closure": false,
         "lat": 41.1398811340332,
         "lon": -112.061683654785,
-        "last_updated": 1798668995
+        "last_updated": 1798669115
       },
       {
         "id": 37264,
@@ -8583,7 +8583,7 @@
         "is_full_closure": false,
         "lat": 40.7536087036133,
         "lon": -111.57202911377,
-        "last_updated": 1798668995
+        "last_updated": 1798669115
       },
       {
         "id": 37356,
@@ -8596,7 +8596,7 @@
         "is_full_closure": false,
         "lat": 41.1846084594727,
         "lon": -112.011108398438,
-        "last_updated": 1798668995
+        "last_updated": 1798669115
       },
       {
         "id": 37551,
@@ -8609,7 +8609,7 @@
         "is_full_closure": false,
         "lat": 40.9791374206543,
         "lon": -111.898040771484,
-        "last_updated": 1798668995
+        "last_updated": 1798669115
       },
       {
         "id": 37552,
@@ -8622,7 +8622,7 @@
         "is_full_closure": false,
         "lat": 40.9654884338379,
         "lon": -111.890907287598,
-        "last_updated": 1798668995
+        "last_updated": 1798669115
       },
       {
         "id": 38315,
@@ -8635,7 +8635,7 @@
         "is_full_closure": false,
         "lat": 41.0032272338867,
         "lon": -111.92830657959,
-        "last_updated": 1798668995
+        "last_updated": 1798669115
       },
       {
         "id": 38319,
@@ -8648,7 +8648,7 @@
         "is_full_closure": false,
         "lat": 40.9887390136719,
         "lon": -111.901420593262,
-        "last_updated": 1798668995
+        "last_updated": 1798669115
       },
       {
         "id": 38320,
@@ -8661,7 +8661,7 @@
         "is_full_closure": false,
         "lat": 40.9921798706055,
         "lon": -111.903396606445,
-        "last_updated": 1798668995
+        "last_updated": 1798669115
       },
       {
         "id": 38332,
@@ -8674,7 +8674,7 @@
         "is_full_closure": false,
         "lat": 40.9791374206543,
         "lon": -111.898040771484,
-        "last_updated": 1798668995
+        "last_updated": 1798669115
       },
       {
         "id": 39014,
@@ -8687,7 +8687,7 @@
         "is_full_closure": false,
         "lat": 41.2544212341309,
         "lon": -111.85994720459,
-        "last_updated": 1798668995
+        "last_updated": 1798669115
       },
       {
         "id": 39113,
@@ -8700,7 +8700,7 @@
         "is_full_closure": false,
         "lat": 41.1372184753418,
         "lon": -111.862312316895,
-        "last_updated": 1798668995
+        "last_updated": 1798669115
       },
       {
         "id": 39247,
@@ -8713,7 +8713,7 @@
         "is_full_closure": false,
         "lat": 41.1396598815918,
         "lon": -111.853317260742,
-        "last_updated": 1798668995
+        "last_updated": 1798669115
       },
       {
         "id": 39534,
@@ -8726,7 +8726,7 @@
         "is_full_closure": false,
         "lat": 40.9892196655273,
         "lon": -111.905921936035,
-        "last_updated": 1798668995
+        "last_updated": 1798669115
       },
       {
         "id": 40967,
@@ -8752,7 +8752,7 @@
         "is_full_closure": false,
         "lat": 41.1835403442383,
         "lon": -112.014419555664,
-        "last_updated": 1798668995
+        "last_updated": 1798669115
       },
       {
         "id": 41147,
@@ -8765,7 +8765,7 @@
         "is_full_closure": false,
         "lat": 41.175121307373,
         "lon": -112.009948730469,
-        "last_updated": 1798668995
+        "last_updated": 1798669115
       },
       {
         "id": 41548,
@@ -19785,9 +19785,9 @@
     {
       "id": "i15_12th_st",
       "name": "I-15 Ogden (12th St)",
-      "current_speed": 22,
+      "current_speed": 24,
       "free_flow_speed": 35,
-      "current_travel_time": 374,
+      "current_travel_time": 354,
       "free_flow_travel_time": 240,
       "confidence": 0.986336,
       "road_closure": false,
@@ -20318,9 +20318,9 @@
       "id": "i15_2700_n",
       "name": "I-15 Pleasant View (2700 N)",
       "current_speed": 24,
-      "free_flow_speed": 36,
+      "free_flow_speed": 35,
       "current_travel_time": 156,
-      "free_flow_travel_time": 105,
+      "free_flow_travel_time": 107,
       "confidence": 0.98,
       "road_closure": false,
       "coordinates": [
