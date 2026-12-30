@@ -19,7 +19,7 @@ UDOT_BASE = "https://www.udottraffic.utah.gov/api/v2/get"
 TOMTOM_FLOW_BASE = "https://api.tomtom.com/traffic/services/4/flowSegmentData/relative0/10/json"
 SNOTEL_BASE = "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data"
 NWS_HEADERS = {
-    "User-Agent": "(ogdenvalleyoutdoors.com, contact@ogdenvalleynews.com)",
+    "User-Agent": "(ogdenvalleyoutdoors.com, contact@ogdenvalleyoutdoors.com)",
     "Accept": "application/geo+json",
 }
 
@@ -30,9 +30,9 @@ BBOX = {"min_lat": 41.12, "max_lat": 41.45, "min_lon": -112.02, "max_lon": -111.
 TOMTOM_CORRIDORS = [
     {"id": "ogden_canyon", "name": "Ogden Canyon (SR-39)", "lat": 41.2425, "lon": -111.8835},
     {"id": "trappers_loop", "name": "Trappers Loop (SR-167)", "lat": 41.1865, "lon": -111.8255},
-    {"id": "north_ogden_divide", "name": "North Ogden Divide", "lat": 41.3450, "lon": -111.9300},
+    {"id": "north_ogden_divide", "name": "North Ogden Divide", "lat": 41.3197, "lon": -111.8994},
     {"id": "huntsville_sr39", "name": "Huntsville (SR-39)", "lat": 41.2610, "lon": -111.7710},
-    {"id": "eden_sr158", "name": "Eden / Powder Mtn Rd (SR-158)", "lat": 41.3265, "lon": -111.8125},
+    {"id": "eden_sr158", "name": "Eden / Powder Mtn Rd (SR-158)", "lat": 41.2988, "lon": -111.8151},
     {"id": "i84_weber_canyon", "name": "I-84 Weber Canyon", "lat": 41.1380, "lon": -111.8350},
     {"id": "i15_12th_st", "name": "I-15 Ogden (12th St)", "lat": 41.2445, "lon": -112.0110},
     {"id": "i15_2700_n", "name": "I-15 Pleasant View (2700 N)", "lat": 41.3075, "lon": -112.0125},
@@ -408,6 +408,8 @@ def get_tomtom_traffic_flow():
         }
         try:
             resp = SESSION.get(TOMTOM_FLOW_BASE, params=params, timeout=15)
+            if resp.status_code == 400 and "/10/json" in TOMTOM_FLOW_BASE:
+                resp = SESSION.get(TOMTOM_FLOW_BASE.replace("/10/json", "/12/json"), params=params, timeout=15)
             resp.raise_for_status()
             fsd = resp.json().get("flowSegmentData") or {}
             coords_raw = (fsd.get("coordinates") or {}).get("coordinate") or []
