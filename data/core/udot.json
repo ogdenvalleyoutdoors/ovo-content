@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-30T22:00:26.492075+00:00",
+  "updated_utc": "2026-12-30T22:17:59.256607+00:00",
   "udot": {
     "cameras": [
       {
@@ -5633,7 +5633,7 @@
         "name": "I-15 SB @ Milepost 246.48, STQ",
         "roadway": "I-15",
         "messages": [
-          "TIME TO\nNEPHI\t17min\nST GEORGE\t3hr 6min"
+          "TIME TO\nNEPHI\t18min\nST GEORGE\t3hr 5min"
         ],
         "lat": 39.997945,
         "lon": -111.763864
@@ -5834,7 +5834,7 @@
         "name": "I-15 NB @ Milepost 90.05, RN",
         "roadway": "I-15",
         "messages": [
-          "TIME TO\nBEAVER\t17min\nRICHFIELD\t1hr 2min"
+          "TIME TO\nBEAVER\t17min\nRICHFIELD\t1hr 3min"
         ],
         "lat": 38.017388,
         "lon": -112.717684
@@ -5898,7 +5898,7 @@
         "name": "I-80 WB @ Echo Canyon / Rest Stop / MP 170.44, SU",
         "roadway": "I-80",
         "messages": [
-          "TIME TO\nPARK CITY\t24min\nOGDEN\t41min"
+          "TIME TO\nPARK CITY\t24min\nOGDEN\t40min"
         ],
         "lat": 41.004062,
         "lon": -111.385188
@@ -5916,8 +5916,8 @@
         "name": "I-15 SB @ Beaver / MP 113.3, BV",
         "roadway": "I-15",
         "messages": [
-          "CEDAR CITY\n43min",
-          "ST GEORGE\n1hr 23min"
+          "CEDAR CITY\n44min",
+          "ST GEORGE\n1hr 24min"
         ],
         "lat": 38.312656,
         "lon": -112.654862
@@ -5926,7 +5926,7 @@
         "name": "I-80 WB @ Milepost 84.73, TE",
         "roadway": "I-80",
         "messages": [
-          "NO_MESSAGE"
+          "TIME TO\nWENDOVER\t1hr 7min"
         ],
         "lat": 40.706238,
         "lon": -112.508751
@@ -5944,7 +5944,7 @@
         "name": "I-15 NB @ Milepost 14.02, WAS",
         "roadway": "I-15",
         "messages": [
-          "TIME TO\nCEDAR CITY\t35min\nZION PARK\t46min"
+          "TIME TO\nCEDAR CITY\t35min\nZION PARK\t45min"
         ],
         "lat": 37.153049,
         "lon": -113.479415
@@ -5972,7 +5972,7 @@
         "name": "I-15 NB @ Beaver / MP 106, BV",
         "roadway": "I-15",
         "messages": [
-          "I-70\n19min"
+          "I-70\n20min"
         ],
         "lat": 38.209103,
         "lon": -112.646606
@@ -5990,7 +5990,7 @@
         "name": "I-15 NB @ Milepos 24.35, LED",
         "roadway": "I-15",
         "messages": [
-          "TIME TO\nCEDAR CITY\t25min\nBEAVER\t1hr 4min"
+          "TIME TO\nCEDAR CITY\t26min\nBEAVER\t1hr 4min"
         ],
         "lat": 37.244814,
         "lon": -113.351955
@@ -6009,7 +6009,7 @@
         "name": "I-80 WB @ 3400 W / MP 116.21, SLC",
         "roadway": "I-80",
         "messages": [
-          "TOOELE\nVIA I-80\t18min\nVIA SR-201\t24min"
+          "TOOELE\nVIA I-80\t18min\nVIA SR-201\t23min"
         ],
         "lat": 40.765981,
         "lon": -111.970596
@@ -6280,7 +6280,7 @@
         "name": "I-80 EB @ 1200 W / MP 118.45, SLC",
         "roadway": "I-80",
         "messages": [
-          "TIME TO\nPARK CITY\t22min\nLAS VEGAS\t5hr 24min"
+          "TIME TO\nPARK CITY\t22min\nLAS VEGAS\t5hr 31min"
         ],
         "lat": 40.764267,
         "lon": -111.925753
@@ -6462,7 +6462,7 @@
         "name": "I-15 SB @ I-70 / Cove Fort / MP 135.25, MD",
         "roadway": "I-15",
         "messages": [
-          "TIME TO\nCEDAR CITY\t59min\nST GEORGE\t1hr 38min"
+          "TIME TO\nCEDAR CITY\t58min\nST GEORGE\t1hr 35min"
         ],
         "lat": 38.600974,
         "lon": -112.608983
@@ -6498,7 +6498,7 @@
         "name": "I-15 NB @ 200 S / MP 356.43, WIL",
         "roadway": "I-15",
         "messages": [
-          "TIME TO\nLOGAN\t36min\nBEAR LAKE\t1hr 27min"
+          "TIME TO\nLOGAN\t33min\nBEAR LAKE\t1hr 19min"
         ],
         "lat": 41.405993,
         "lon": -112.048637
@@ -6562,7 +6562,7 @@
         "name": "I-70 WB @ I-15 / Cove Fort / MP 2.4, MD",
         "roadway": "I-70",
         "messages": [
-          "TIME TO\nFILLMORE\t28min\nBEAVER\t20min"
+          "TIME TO\nFILLMORE\t27min\nBEAVER\t19min"
         ],
         "lat": 38.591336,
         "lon": -112.583242
@@ -6601,22 +6601,22 @@
         "roadway": "",
         "lat": 40.6371,
         "lon": -111.905,
-        "air_temp": "51.90",
-        "surface_temp": "53.2",
+        "air_temp": "51.92",
+        "surface_temp": "52.7",
         "surface_status": "Dry",
-        "wind_speed": "23.98",
-        "wind_gust": "33.76"
+        "wind_speed": "18.96",
+        "wind_gust": "35.95"
       },
       {
         "station": "I-15 @ Alpine Pt of Mtn",
         "roadway": "",
         "lat": 40.4497,
         "lon": -111.9116,
-        "air_temp": "45.68",
+        "air_temp": "46.17",
         "surface_temp": "47.3",
         "surface_status": "Dry",
-        "wind_speed": "21.75",
-        "wind_gust": "28.72"
+        "wind_speed": "23.08",
+        "wind_gust": "38.14"
       },
       {
         "station": "I-15 @ Dog Valley SB",
@@ -6634,22 +6634,22 @@
         "roadway": "",
         "lat": 40.7616,
         "lon": -113.0104,
-        "air_temp": "48.03",
-        "surface_temp": "52.2",
+        "air_temp": "47.55",
+        "surface_temp": "51.6",
         "surface_status": "Dry",
-        "wind_speed": "17.72",
-        "wind_gust": "27.18"
+        "wind_speed": "23.07",
+        "wind_gust": "29.15"
       },
       {
         "station": "I-80 @ Lakepoint",
         "roadway": "",
         "lat": 40.6924,
         "lon": -112.2644,
-        "air_temp": "51.94",
-        "surface_temp": "51.1",
+        "air_temp": "53.53",
+        "surface_temp": "50.9",
         "surface_status": "Dry",
-        "wind_speed": "23.04",
-        "wind_gust": "34.41"
+        "wind_speed": "16.59",
+        "wind_gust": "30.47"
       },
       {
         "station": "I-15 @ Centerville",
@@ -6667,44 +6667,44 @@
         "roadway": "",
         "lat": 39.4097,
         "lon": -112.0517,
-        "air_temp": "47.60",
-        "surface_temp": "48.7",
+        "air_temp": "47.27",
+        "surface_temp": "47.8",
         "surface_status": "Dry",
-        "wind_speed": "5.63",
-        "wind_gust": "8.99"
+        "wind_speed": "5.19",
+        "wind_gust": "7.67"
       },
       {
         "station": "I-15 @ Plymouth",
         "roadway": "",
         "lat": 41.8861,
         "lon": -112.1692,
-        "air_temp": "40.82",
-        "surface_temp": "39.4",
+        "air_temp": "41.54",
+        "surface_temp": "40.6",
         "surface_status": "Wet",
-        "wind_speed": "4.00",
-        "wind_gust": "5.70"
+        "wind_speed": "5.65",
+        "wind_gust": "9.64"
       },
       {
         "station": "I-15 @ Tremonton",
         "roadway": "",
         "lat": 41.6904,
         "lon": -112.1629,
-        "air_temp": "41.10",
-        "surface_temp": "39.4",
+        "air_temp": "40.90",
+        "surface_temp": "39.7",
         "surface_status": "Damp",
-        "wind_speed": "8.66",
-        "wind_gust": "14.03"
+        "wind_speed": "5.03",
+        "wind_gust": "6.80"
       },
       {
         "station": "I-15 @ Willard POE",
         "roadway": "",
         "lat": 41.4402,
         "lon": -112.0564,
-        "air_temp": "48.53",
-        "surface_temp": "44.4",
+        "air_temp": "48.86",
+        "surface_temp": "46",
         "surface_status": "Dry",
-        "wind_speed": "18.81",
-        "wind_gust": "28.28"
+        "wind_speed": "17.56",
+        "wind_gust": "29.37"
       },
       {
         "station": "I-15 @ Bluffdale",
@@ -6722,264 +6722,264 @@
         "roadway": "",
         "lat": 37.4821,
         "lon": -113.22,
-        "air_temp": "44.81",
-        "surface_temp": "45.9",
+        "air_temp": "44.94",
+        "surface_temp": "46",
         "surface_status": "Dry",
-        "wind_speed": "24.61",
-        "wind_gust": "40.11"
+        "wind_speed": "22.50",
+        "wind_gust": "38.58"
       },
       {
         "station": "I-15 @ Scipio Summit",
         "roadway": "",
         "lat": 39.2033,
         "lon": -112.1734,
-        "air_temp": "42.24",
+        "air_temp": "41.73",
         "surface_temp": "46.9",
         "surface_status": "Dry",
-        "wind_speed": "9.19",
-        "wind_gust": "14.25"
+        "wind_speed": "9.49",
+        "wind_gust": "13.15"
       },
       {
         "station": "I-80 @ Wendover POE",
         "roadway": "",
         "lat": 40.746,
         "lon": -113.9908,
-        "air_temp": "51.39",
+        "air_temp": "50.30",
         "surface_temp": null,
         "surface_status": null,
-        "wind_speed": "16.89",
-        "wind_gust": "24.77"
+        "wind_speed": "13.08",
+        "wind_gust": "18.41"
       },
       {
         "station": "I-80 @ Parleys Summit",
         "roadway": "",
         "lat": 40.7528,
         "lon": -111.6248,
-        "air_temp": "37.07",
+        "air_temp": "37.40",
         "surface_temp": null,
         "surface_status": null,
-        "wind_speed": "1.83",
-        "wind_gust": "8.94"
+        "wind_speed": "2.38",
+        "wind_gust": "5.59"
       },
       {
         "station": "I-80 @ Kimball Jct",
         "roadway": "",
         "lat": 40.7275,
         "lon": -111.5426,
-        "air_temp": "38.90",
-        "surface_temp": "42.6",
-        "surface_status": "Damp",
-        "wind_speed": "8.86",
-        "wind_gust": "12.71"
+        "air_temp": "37.75",
+        "surface_temp": "41.9",
+        "surface_status": "Dry",
+        "wind_speed": "17.46",
+        "wind_gust": "24.33"
       },
       {
         "station": "I-84 @ MP 14 Chaulk Hill",
         "roadway": "",
         "lat": 41.9113,
         "lon": -112.6052,
-        "air_temp": "37.22",
-        "surface_temp": "38.1",
+        "air_temp": "36.82",
+        "surface_temp": "37.8",
         "surface_status": "Wet",
-        "wind_speed": "5.61",
-        "wind_gust": "9.21"
+        "wind_speed": "7.06",
+        "wind_gust": "9.64"
       },
       {
         "station": "I-84 @ Weber Canyon",
         "roadway": "",
         "lat": 41.1379,
         "lon": -111.8868,
-        "air_temp": "44.37",
-        "surface_temp": "48.4",
+        "air_temp": "45.07",
+        "surface_temp": "49.1",
         "surface_status": "Dry",
-        "wind_speed": "12.09",
-        "wind_gust": "26.96"
+        "wind_speed": "18.10",
+        "wind_gust": "33.98"
       },
       {
         "station": "I-80 @ mp 78",
         "roadway": "",
         "lat": 40.7404,
         "lon": -112.624,
-        "air_temp": "49.96",
+        "air_temp": "50.47",
         "surface_temp": null,
         "surface_status": null,
-        "wind_speed": "9.11",
-        "wind_gust": "19.95"
+        "wind_speed": "4.99",
+        "wind_gust": "23.45"
       },
       {
         "station": "I-84 @ MP 112 Devils Slide",
         "roadway": "",
         "lat": 41.06194,
         "lon": -111.5477,
-        "air_temp": "45.19",
+        "air_temp": "45.42",
         "surface_temp": "43.2",
         "surface_status": "Dry",
-        "wind_speed": "5.36",
-        "wind_gust": "10.52"
+        "wind_speed": "7.11",
+        "wind_gust": "10.74"
       },
       {
         "station": "I-15 @ Beaver Ridge",
         "roadway": "",
         "lat": 38.14989,
         "lon": -112.61045,
-        "air_temp": "44.25",
-        "surface_temp": "48.7",
+        "air_temp": "45.40",
+        "surface_temp": "48.2",
         "surface_status": "Dry",
-        "wind_speed": "8.13",
-        "wind_gust": "14.25"
+        "wind_speed": "5.53",
+        "wind_gust": "9.86"
       },
       {
         "station": "Riverdale Rd",
         "roadway": "",
         "lat": 41.1748,
         "lon": -112.0092,
-        "air_temp": "48.94",
-        "surface_temp": "48.6",
+        "air_temp": "49.20",
+        "surface_temp": "48.9",
         "surface_status": "Dry",
-        "wind_speed": "15.48",
-        "wind_gust": "26.52"
+        "wind_speed": "17.47",
+        "wind_gust": "26.74"
       },
       {
         "station": "I-15 @ Wildcat Ridge",
         "roadway": "",
         "lat": 38.4212,
         "lon": -112.6492,
-        "air_temp": "44.33",
+        "air_temp": "45.30",
         "surface_temp": null,
         "surface_status": null,
-        "wind_speed": "12.69",
-        "wind_gust": "21.26"
+        "wind_speed": "9.63",
+        "wind_gust": "19.95"
       },
       {
         "station": "I-70 @ I-15",
         "roadway": "",
         "lat": 38.5771,
         "lon": -112.6038,
-        "air_temp": "44.20",
-        "surface_temp": "46.6",
+        "air_temp": "44.40",
+        "surface_temp": "46",
         "surface_status": "Dry",
-        "wind_speed": "21.22",
-        "wind_gust": "29.37"
+        "wind_speed": "18.85",
+        "wind_gust": "28.50"
       },
       {
         "station": "I-15 @ MP 169",
         "roadway": "",
         "lat": 39.0202,
         "lon": -112.3047,
-        "air_temp": "41.35",
-        "surface_temp": "45.7",
+        "air_temp": "41.93",
+        "surface_temp": "45.3",
         "surface_status": "Dry",
-        "wind_speed": "6.54",
-        "wind_gust": "8.55"
+        "wind_speed": "5.13",
+        "wind_gust": "6.36"
       },
       {
         "station": "I-15 @ Paragonah",
         "roadway": "",
         "lat": 37.9292,
         "lon": -112.7657,
-        "air_temp": "48.38",
+        "air_temp": "48.74",
         "surface_temp": "51.6",
         "surface_status": "Dry",
-        "wind_speed": "6.74",
-        "wind_gust": "9.43"
+        "wind_speed": "3.73",
+        "wind_gust": "8.55"
       },
       {
         "station": "I-80 @ MP 68 West Delle",
         "roadway": "",
         "lat": 40.7729,
         "lon": -112.801,
-        "air_temp": "48.49",
+        "air_temp": "48.71",
         "surface_temp": null,
         "surface_status": null,
-        "wind_speed": "21.11",
-        "wind_gust": "34.85"
+        "wind_speed": "26.36",
+        "wind_gust": "33.98"
       },
       {
         "station": "I-80 @ MP 136 Lambs Canyon WB",
         "roadway": "",
         "lat": 40.7397,
         "lon": -111.673,
-        "air_temp": "41.00",
-        "surface_temp": "42.3",
+        "air_temp": "40.10",
+        "surface_temp": "41.9",
         "surface_status": "Dry",
-        "wind_speed": "4.43",
-        "wind_gust": "9.86"
+        "wind_speed": "11.50",
+        "wind_gust": "15.12"
       },
       {
         "station": "I-15 @ MP 398 Portage",
         "roadway": "",
         "lat": 41.9675,
         "lon": -112.1808,
-        "air_temp": "39.71",
-        "surface_temp": "39.2",
+        "air_temp": "40.21",
+        "surface_temp": "39.9",
         "surface_status": "Wet",
-        "wind_speed": "6.41",
-        "wind_gust": "14.47"
+        "wind_speed": "8.82",
+        "wind_gust": "12.49"
       },
       {
         "station": "I-15 @ MP 62.5 North Cedar City",
         "roadway": "",
         "lat": 37.7275,
         "lon": -113.0511,
-        "air_temp": "46.72",
+        "air_temp": "46.93",
         "surface_temp": null,
         "surface_status": null,
-        "wind_speed": "16.91",
-        "wind_gust": "27.84"
+        "wind_speed": "17.11",
+        "wind_gust": "25.43"
       },
       {
         "station": "I-84 @ MP 108 Taggarts WB",
         "roadway": "",
         "lat": 41.0534,
         "lon": -111.599,
-        "air_temp": "45.95",
-        "surface_temp": "43.7",
+        "air_temp": "45.11",
+        "surface_temp": "42.8",
         "surface_status": "Dry",
-        "wind_speed": "1.44",
-        "wind_gust": "6.80"
+        "wind_speed": "1.33",
+        "wind_gust": "2.63"
       },
       {
         "station": "I-15 @ MP 37 Ash Creek",
         "roadway": "",
         "lat": 37.4116,
         "lon": -113.2348,
-        "air_temp": "46.86",
-        "surface_temp": "47.7",
+        "air_temp": "46.96",
+        "surface_temp": "48",
         "surface_status": "Dry",
-        "wind_speed": "13.63",
-        "wind_gust": "23.24"
+        "wind_speed": "10.32",
+        "wind_gust": "18.85"
       },
       {
         "station": "I-15 @ MP 333 Antelope Drive",
         "roadway": "",
         "lat": 41.09,
         "lon": -111.9906,
-        "air_temp": "48.21",
-        "surface_temp": "48.9",
+        "air_temp": "48.44",
+        "surface_temp": "49.6",
         "surface_status": "Dry",
-        "wind_speed": "14.42",
-        "wind_gust": "27.40"
+        "wind_speed": "11.39",
+        "wind_gust": "23.45"
       },
       {
         "station": "I-15 @ MP 140 Baker Canyon NB",
         "roadway": "",
         "lat": 38.682,
         "lon": -112.597,
-        "air_temp": "47.25",
-        "surface_temp": "51.3",
+        "air_temp": "46.90",
+        "surface_temp": "51.4",
         "surface_status": "Dry",
-        "wind_speed": "19.55",
-        "wind_gust": "28.93"
+        "wind_speed": "16.15",
+        "wind_gust": "24.33"
       },
       {
         "station": "I-80 @ MP 134 East Canyon WB",
         "roadway": "",
         "lat": 40.75182,
         "lon": -111.71386,
-        "air_temp": "44.49",
-        "surface_temp": "45.9",
+        "air_temp": "44.39",
+        "surface_temp": "44.6",
         "surface_status": "Dry",
-        "wind_speed": "14.27",
-        "wind_gust": "20.39"
+        "wind_speed": "6.72",
+        "wind_gust": "11.18"
       },
       {
         "station": "I-80 @ MP 142 Jeremy Ranch",
@@ -6987,7 +6987,7 @@
         "lat": 40.75317,
         "lon": -111.5718,
         "air_temp": null,
-        "surface_temp": "41.5",
+        "surface_temp": "42.1",
         "surface_status": "Dry",
         "wind_speed": null,
         "wind_gust": null
@@ -6997,11 +6997,11 @@
         "roadway": "",
         "lat": 40.739,
         "lon": -111.6725,
-        "air_temp": "41.00",
-        "surface_temp": "43.9",
+        "air_temp": "40.10",
+        "surface_temp": "44.1",
         "surface_status": "Dry",
-        "wind_speed": "4.43",
-        "wind_gust": "9.86"
+        "wind_speed": "11.50",
+        "wind_gust": "15.12"
       },
       {
         "station": "I-80 @ MP 132 Mt. Aire EB",
@@ -7009,7 +7009,7 @@
         "lat": 40.7422,
         "lon": -111.7361,
         "air_temp": null,
-        "surface_temp": "45.9",
+        "surface_temp": "46",
         "surface_status": "Dry",
         "wind_speed": null,
         "wind_gust": null
@@ -7019,22 +7019,22 @@
         "roadway": "",
         "lat": 40.72,
         "lon": -111.8526,
-        "air_temp": "53.85",
+        "air_temp": "53.61",
         "surface_temp": "51.3",
         "surface_status": "Dry",
-        "wind_speed": "10.35",
-        "wind_gust": "27.84"
+        "wind_speed": "11.25",
+        "wind_gust": "25.65"
       },
       {
         "station": "SR-39 @ MP 14 Pineview Dam",
         "roadway": "",
         "lat": 41.2537,
         "lon": -111.8413,
-        "air_temp": "45.71",
-        "surface_temp": "40.8",
+        "air_temp": "46.80",
+        "surface_temp": "40.6",
         "surface_status": "Wet",
-        "wind_speed": "5.41",
-        "wind_gust": "15.56"
+        "wind_speed": "6.30",
+        "wind_gust": "16.00"
       },
       {
         "station": "I-80 @ MP 138 Parleys Creek Crossing EB",
@@ -7042,7 +7042,7 @@
         "lat": 40.7465,
         "lon": -111.6444,
         "air_temp": null,
-        "surface_temp": "43.2",
+        "surface_temp": "42.3",
         "surface_status": "Dry",
         "wind_speed": null,
         "wind_gust": null
@@ -7052,88 +7052,88 @@
         "roadway": "",
         "lat": 40.7583,
         "lon": -111.9121,
-        "air_temp": "51.58",
-        "surface_temp": "53.4",
+        "air_temp": "51.78",
+        "surface_temp": "53.2",
         "surface_status": "Dry",
-        "wind_speed": "15.70",
-        "wind_gust": "27.62"
+        "wind_speed": "8.71",
+        "wind_gust": "26.74"
       },
       {
         "station": "I-15 @ 2400 S",
         "roadway": "",
         "lat": 40.7152,
         "lon": -111.90485,
-        "air_temp": "50.81",
-        "surface_temp": "52",
+        "air_temp": "50.92",
+        "surface_temp": "52.2",
         "surface_status": "Dry",
-        "wind_speed": "22.85",
-        "wind_gust": "37.70"
+        "wind_speed": "26.29",
+        "wind_gust": "40.11"
       },
       {
         "station": "I-80 @ MP 128 Mouth of Parleys",
         "roadway": "",
         "lat": 40.712,
         "lon": -111.802,
-        "air_temp": "49.41",
-        "surface_temp": "50",
+        "air_temp": "49.57",
+        "surface_temp": "50.2",
         "surface_status": "Dry",
-        "wind_speed": "8.20",
-        "wind_gust": "26.52"
+        "wind_speed": "12.47",
+        "wind_gust": "31.13"
       },
       {
         "station": "I-80 @ Parleys Canyon Quarry EB",
         "roadway": "",
         "lat": 40.7281,
         "lon": -111.7656,
-        "air_temp": "48.38",
-        "surface_temp": "47.1",
+        "air_temp": "47.95",
+        "surface_temp": "47.3",
         "surface_status": "Dry",
-        "wind_speed": "15.20",
-        "wind_gust": "25.21"
+        "wind_speed": "10.82",
+        "wind_gust": "30.91"
       },
       {
         "station": "I-80 @ Silver Ck Jct",
         "roadway": "",
         "lat": 40.732,
         "lon": -111.4983,
-        "air_temp": "38.72",
+        "air_temp": "38.96",
         "surface_temp": null,
         "surface_status": null,
-        "wind_speed": "23.39",
-        "wind_gust": "30.25"
+        "wind_speed": "22.62",
+        "wind_gust": "31.56"
       },
       {
         "station": "I-80 @ Wahsatch",
         "roadway": "",
         "lat": 41.19522,
         "lon": -111.11397,
-        "air_temp": "38.07",
-        "surface_temp": "43.3",
+        "air_temp": "37.79",
+        "surface_temp": "42.6",
         "surface_status": "Dry",
-        "wind_speed": "24.04",
-        "wind_gust": "31.13"
+        "wind_speed": "19.97",
+        "wind_gust": "28.93"
       },
       {
         "station": "SR-167 @ Trappers Loop",
         "roadway": "",
         "lat": 41.2058,
         "lon": -111.8166,
-        "air_temp": "40.84",
-        "surface_temp": "40.1",
+        "air_temp": "40.95",
+        "surface_temp": "40.6",
         "surface_status": "Damp",
-        "wind_speed": "18.52",
-        "wind_gust": "28.93"
+        "wind_speed": "19.17",
+        "wind_gust": "29.81"
       },
       {
         "station": "I-80 @ mp 29",
         "roadway": "",
         "lat": 40.7313,
         "lon": -113.4992,
-        "air_temp": "47.56",
+        "air_temp": "47.16",
         "surface_temp": null,
         "surface_status": null,
-        "wind_speed": "22.91",
-        "wind_gust": "28.72"
+        "wind_speed": "23.51",
+        "wind_gust": "28.28"
       },
       {
         "station": "I-80 @ MP 155.5 Wanship",
@@ -7141,7 +7141,7 @@
         "lat": 40.81295,
         "lon": -111.40141,
         "air_temp": "42.50",
-        "surface_temp": "44.1",
+        "surface_temp": "43.3",
         "surface_status": "Dry",
         "wind_speed": "16.11",
         "wind_gust": "28.06"
@@ -7152,7 +7152,7 @@
         "lat": 40.073,
         "lon": -111.7151,
         "air_temp": "47.68",
-        "surface_temp": "46.2",
+        "surface_temp": "46.8",
         "surface_status": "Dry",
         "wind_speed": "1.44",
         "wind_gust": "4.82"
@@ -7162,44 +7162,44 @@
         "roadway": "",
         "lat": 38.2934,
         "lon": -112.651,
-        "air_temp": "45.47",
-        "surface_temp": "49.6",
+        "air_temp": "45.41",
+        "surface_temp": "51.6",
         "surface_status": "Dry",
-        "wind_speed": "12.26",
-        "wind_gust": "19.95"
+        "wind_speed": "11.00",
+        "wind_gust": "21.04"
       },
       {
         "station": "SR-201 @ I-80",
         "roadway": "",
         "lat": 40.72255,
         "lon": -112.22569,
-        "air_temp": "52.82",
-        "surface_temp": "51.4",
+        "air_temp": "53.16",
+        "surface_temp": "51.1",
         "surface_status": "Dry",
-        "wind_speed": "7.89",
-        "wind_gust": "39.02"
+        "wind_speed": "8.96",
+        "wind_gust": "36.61"
       },
       {
         "station": "I-80 @ MP 71 East Delle",
         "roadway": "",
         "lat": 40.756,
         "lon": -112.75845,
-        "air_temp": "48.66",
+        "air_temp": "48.77",
         "surface_temp": null,
         "surface_status": null,
-        "wind_speed": "23.79",
-        "wind_gust": "33.54"
+        "wind_speed": "24.63",
+        "wind_gust": "32.00"
       },
       {
         "station": "I-80 @ MP 79 Timpie",
         "roadway": "",
         "lat": 40.7335,
         "lon": -112.6018,
-        "air_temp": "50.41",
+        "air_temp": "48.65",
         "surface_temp": null,
         "surface_status": null,
-        "wind_speed": "13.60",
-        "wind_gust": "29.59"
+        "wind_speed": "20.96",
+        "wind_gust": "29.81"
       },
       {
         "station": "I-80 @ MP 172 Echo Canyon",
@@ -7228,88 +7228,88 @@
         "roadway": "",
         "lat": 39.5944,
         "lon": -111.9161,
-        "air_temp": "43.88",
-        "surface_temp": "47.7",
+        "air_temp": "44.60",
+        "surface_temp": "47.1",
         "surface_status": "Dry",
-        "wind_speed": "12.56",
-        "wind_gust": "15.56"
+        "wind_speed": "14.37",
+        "wind_gust": "17.32"
       },
       {
         "station": "I-80 @ MP 151 Tollgate Canyon",
         "roadway": "",
         "lat": 40.7749,
         "lon": -111.4678,
-        "air_temp": "39.68",
-        "surface_temp": "41.4",
+        "air_temp": "39.88",
+        "surface_temp": "41",
         "surface_status": "Dry",
-        "wind_speed": "18.14",
-        "wind_gust": "28.93"
+        "wind_speed": "7.53",
+        "wind_gust": "19.29"
       },
       {
         "station": "I-84 @ MP 108 Taggarts EB",
         "roadway": "",
         "lat": 41.0531,
         "lon": -111.5987,
-        "air_temp": "45.95",
-        "surface_temp": "44.6",
+        "air_temp": "45.11",
+        "surface_temp": "43",
         "surface_status": "Dry",
-        "wind_speed": "1.44",
-        "wind_gust": "6.80"
+        "wind_speed": "1.33",
+        "wind_gust": "2.63"
       },
       {
         "station": "I-15 @ MP 29 Browse SB",
         "roadway": "",
         "lat": 37.309,
         "lon": -113.2971,
-        "air_temp": "51.16",
+        "air_temp": "51.37",
         "surface_temp": "52.2",
         "surface_status": "Dry",
-        "wind_speed": "7.57",
-        "wind_gust": "10.74"
+        "wind_speed": "8.23",
+        "wind_gust": "12.28"
       },
       {
         "station": "I-15 @ MP 144",
         "roadway": "",
         "lat": 38.7379,
         "lon": -112.5844,
-        "air_temp": "45.82",
+        "air_temp": "46.79",
         "surface_temp": null,
         "surface_status": null,
-        "wind_speed": "8.27",
-        "wind_gust": "19.51"
+        "wind_speed": "8.71",
+        "wind_gust": "17.10"
       },
       {
         "station": "US-89 @ MP 406 Weber River",
         "roadway": "",
         "lat": 41.1351,
         "lon": -111.91205,
-        "air_temp": "48.59",
-        "surface_temp": "48.2",
+        "air_temp": "48.69",
+        "surface_temp": "48.7",
         "surface_status": "Dry",
-        "wind_speed": "12.10",
-        "wind_gust": "20.39"
+        "wind_speed": "15.56",
+        "wind_gust": "24.77"
       },
       {
         "station": "SR-39 @ MP 17.5 Huntsville",
         "roadway": "",
         "lat": 41.24793,
         "lon": -111.77576,
-        "air_temp": "46.83",
-        "surface_temp": "40.8",
+        "air_temp": "45.68",
+        "surface_temp": "41.7",
         "surface_status": "Dry",
-        "wind_speed": "3.43",
-        "wind_gust": "9.43"
+        "wind_speed": "8.57",
+        "wind_gust": "10.74"
       },
       {
         "station": "I-80 @ Parleys Canyon Quarry WB",
         "roadway": "",
         "lat": 40.72865,
         "lon": -111.76525,
-        "air_temp": "47.86",
-        "surface_temp": "43.2",
+        "air_temp": "48.38",
+        "surface_temp": "43.9",
         "surface_status": "Dry",
-        "wind_speed": "17.51",
-        "wind_gust": "38.58"
+        "wind_speed": "15.20",
+        "wind_gust": "25.21"
       },
       {
         "station": "I-80 @ MP 139.5 Parleys Lane Bridge WB",
@@ -7317,7 +7317,7 @@
         "lat": 40.7532,
         "lon": -111.6147,
         "air_temp": null,
-        "surface_temp": "40.3",
+        "surface_temp": "41",
         "surface_status": "Dry",
         "wind_speed": null,
         "wind_gust": null
@@ -7338,22 +7338,22 @@
         "roadway": "",
         "lat": 38.6727,
         "lon": -112.5891,
-        "air_temp": "46.25",
+        "air_temp": "46.04",
         "surface_temp": null,
         "surface_status": null,
-        "wind_speed": "22.87",
-        "wind_gust": "36.17"
+        "wind_speed": "26.19",
+        "wind_gust": "37.48"
       },
       {
         "station": "I-84 @ MP 30.5 Whites Valley",
         "roadway": "",
         "lat": 41.8101,
         "lon": -112.3394,
-        "air_temp": "39.56",
-        "surface_temp": "39.7",
+        "air_temp": "38.16",
+        "surface_temp": "38.3",
         "surface_status": "Wet",
-        "wind_speed": "7.88",
-        "wind_gust": "16.22"
+        "wind_speed": "12.06",
+        "wind_gust": "14.47"
       },
       {
         "station": "I-80 @ mp 1",
@@ -7371,87 +7371,87 @@
         "roadway": "",
         "lat": 39.9371,
         "lon": -111.8112,
-        "air_temp": "43.70",
-        "surface_temp": "47.5",
+        "air_temp": "45.14",
+        "surface_temp": "48.6",
         "surface_status": "Dry",
-        "wind_speed": "14.56",
-        "wind_gust": "21.04"
+        "wind_speed": "8.69",
+        "wind_gust": "15.12"
       },
       {
         "station": "I-15 @ Orem",
         "roadway": "",
         "lat": 40.31918,
         "lon": -111.72648,
-        "air_temp": "50.06",
-        "surface_temp": "49.8",
+        "air_temp": "50.91",
+        "surface_temp": "49.6",
         "surface_status": "Dry",
-        "wind_speed": "2.67",
-        "wind_gust": "7.45"
+        "wind_speed": "2.33",
+        "wind_gust": "7.67"
       },
       {
         "station": "I-15 @ Provo",
         "roadway": "",
         "lat": 40.20438,
         "lon": -111.65569,
-        "air_temp": "49.54",
-        "surface_temp": "48.9",
+        "air_temp": "50.05",
+        "surface_temp": "49.1",
         "surface_status": "Dry",
-        "wind_speed": "4.92",
-        "wind_gust": "11.62"
+        "wind_speed": "2.02",
+        "wind_gust": "12.28"
       },
       {
         "station": "I-80 @ MP 163 Coalville",
         "roadway": "",
         "lat": 40.91775,
         "lon": -111.40721,
-        "air_temp": "44.57",
+        "air_temp": "44.34",
         "surface_temp": null,
         "surface_status": "Dry",
-        "wind_speed": "19.03",
-        "wind_gust": "27.40"
+        "wind_speed": "17.88",
+        "wind_gust": "27.18"
       },
       {
         "station": "I-15 @ MP 125.5 Pine Creek Hill",
         "roadway": "",
         "lat": 38.4809,
         "lon": -112.6166,
-        "air_temp": "41.53",
-        "surface_temp": "44.4",
+        "air_temp": "41.60",
+        "surface_temp": "44.2",
         "surface_status": "Dry",
-        "wind_speed": "21.26",
-        "wind_gust": "34.20"
+        "wind_speed": "20.30",
+        "wind_gust": "27.40"
       },
       {
         "station": "I-215 @ I-80",
         "roadway": "",
         "lat": 40.76605,
         "lon": -111.9499,
-        "air_temp": "50.49",
-        "surface_temp": "50.7",
+        "air_temp": "50.94",
+        "surface_temp": "50.5",
         "surface_status": "Dry",
-        "wind_speed": "25.42",
-        "wind_gust": "43.84"
+        "wind_speed": "21.19",
+        "wind_gust": "38.80"
       },
       {
         "station": "I-80 @ MP 81 Dolomite",
         "roadway": "",
         "lat": 40.722,
         "lon": -112.564,
-        "air_temp": "46.41",
+        "air_temp": "46.28",
         "surface_temp": null,
         "surface_status": null,
-        "wind_speed": "29.08",
-        "wind_gust": "36.61"
+        "wind_speed": "23.07",
+        "wind_gust": "31.56"
       },
       {
         "station": "I-15 @ MP 57 Cedar City",
         "roadway": "",
         "lat": 37.655,
         "lon": -113.0829,
-        "air_temp": "44.34",
-        "surface_temp": "49.5",
+        "air_temp": "44.57",
+        "surface_temp": "47.5",
         "surface_status": "Dry",
-        "wind_speed": "16.72",
+        "wind_speed": "12.45",
         "wind_gust": "26.74"
       },
       {
@@ -7459,33 +7459,33 @@
         "roadway": "",
         "lat": 40.748,
         "lon": -114.009,
-        "air_temp": "49.71",
+        "air_temp": "50.65",
         "surface_temp": null,
         "surface_status": null,
-        "wind_speed": "9.34",
-        "wind_gust": "13.37"
+        "wind_speed": "17.41",
+        "wind_gust": "24.77"
       },
       {
         "station": "I-15 @ MP 350 Farr West",
         "roadway": "",
         "lat": 41.3204,
         "lon": -112.0267,
-        "air_temp": "47.90",
-        "surface_temp": "48.6",
+        "air_temp": "48.18",
+        "surface_temp": "48.4",
         "surface_status": "Dry",
-        "wind_speed": "15.91",
-        "wind_gust": "21.26"
+        "wind_speed": "13.16",
+        "wind_gust": "21.70"
       },
       {
         "station": "I-15 @ MP 54 Hamiltons Fort",
         "roadway": "",
         "lat": 37.62836,
         "lon": -113.12063,
-        "air_temp": "42.54",
+        "air_temp": "42.98",
         "surface_temp": null,
         "surface_status": null,
-        "wind_speed": "23.35",
-        "wind_gust": "33.76"
+        "wind_speed": "24.16",
+        "wind_gust": "38.36"
       },
       {
         "station": "I-84 @ MP 91 Devils Gate",
@@ -7493,7 +7493,7 @@
         "lat": 41.1397,
         "lon": -111.8539,
         "air_temp": null,
-        "surface_temp": "45.9",
+        "surface_temp": "46.4",
         "surface_status": "Dry",
         "wind_speed": null,
         "wind_gust": null
@@ -7504,10 +7504,10 @@
         "lat": 38.6357,
         "lon": -112.6093,
         "air_temp": "43.06",
-        "surface_temp": "48",
+        "surface_temp": "47.5",
         "surface_status": "Dry",
-        "wind_speed": "28.34",
-        "wind_gust": "37.70"
+        "wind_speed": "26.06",
+        "wind_gust": "36.39"
       },
       {
         "station": "SR-39 @ MP 46 Monte Cristo",
@@ -7525,22 +7525,22 @@
         "roadway": "",
         "lat": 40.7269,
         "lon": -113.2803,
-        "air_temp": "48.15",
+        "air_temp": "47.48",
         "surface_temp": null,
         "surface_status": null,
-        "wind_speed": "28.13",
-        "wind_gust": "36.39"
+        "wind_speed": "24.44",
+        "wind_gust": "36.17"
       },
       {
         "station": "I-15 @ MP 29 Browse NB",
         "roadway": "",
         "lat": 37.3087,
         "lon": -113.2969,
-        "air_temp": "51.16",
+        "air_temp": "51.37",
         "surface_temp": "52",
         "surface_status": "Dry",
-        "wind_speed": "7.57",
-        "wind_gust": "10.74"
+        "wind_speed": "8.23",
+        "wind_gust": "12.28"
       },
       {
         "station": "I-80 @ MP 107",
@@ -7548,43 +7548,43 @@
         "lat": 40.7701,
         "lon": -112.1508,
         "air_temp": "48.39",
-        "surface_temp": "48.6",
+        "surface_temp": "48",
         "surface_status": "Dry",
-        "wind_speed": "20.21",
-        "wind_gust": "31.13"
+        "wind_speed": "18.61",
+        "wind_gust": "29.81"
       },
       {
         "station": "I-15 @ MP 140 Baker Canyon SB",
         "roadway": "",
         "lat": 38.68175,
         "lon": -112.5975,
-        "air_temp": "47.25",
-        "surface_temp": "52.2",
+        "air_temp": "46.90",
+        "surface_temp": "52",
         "surface_status": "Dry",
-        "wind_speed": "19.55",
-        "wind_gust": "28.93"
+        "wind_speed": "16.15",
+        "wind_gust": "24.33"
       },
       {
         "station": "I-80 @ MP 134 East Canyon EB",
         "roadway": "",
         "lat": 40.7509,
         "lon": -111.7138,
-        "air_temp": "44.49",
-        "surface_temp": "46.2",
+        "air_temp": "44.39",
+        "surface_temp": "45.5",
         "surface_status": "Dry",
-        "wind_speed": "14.27",
-        "wind_gust": "20.39"
+        "wind_speed": "6.72",
+        "wind_gust": "11.18"
       },
       {
         "station": "SR-158 @ MP 11.5 Powder Mountain",
         "roadway": "",
         "lat": 41.37884,
         "lon": -111.7841,
-        "air_temp": "30.52",
-        "surface_temp": "29.3",
+        "air_temp": "30.88",
+        "surface_temp": "29.7",
         "surface_status": "Wet",
-        "wind_speed": "17.65",
-        "wind_gust": "32.04"
+        "wind_speed": "14.94",
+        "wind_gust": "33.16"
       },
       {
         "station": "I-80 @ MP 132 Mt. Aire WB",
@@ -7592,7 +7592,7 @@
         "lat": 40.74214,
         "lon": -111.7398,
         "air_temp": null,
-        "surface_temp": "46.9",
+        "surface_temp": "47.1",
         "surface_status": "Dry",
         "wind_speed": null,
         "wind_gust": null
@@ -7603,7 +7603,7 @@
         "lat": 40.7529,
         "lon": -111.6148,
         "air_temp": null,
-        "surface_temp": "40.1",
+        "surface_temp": "40.3",
         "surface_status": "Dry",
         "wind_speed": null,
         "wind_gust": null
@@ -7614,7 +7614,7 @@
         "lat": 40.74726,
         "lon": -111.6428,
         "air_temp": null,
-        "surface_temp": "41.4",
+        "surface_temp": "41.2",
         "surface_status": "Dry",
         "wind_speed": null,
         "wind_gust": null
@@ -7624,11 +7624,11 @@
         "roadway": "",
         "lat": 41.114,
         "lon": -111.7631,
-        "air_temp": "46.71",
-        "surface_temp": "46.9",
+        "air_temp": "47.40",
+        "surface_temp": "47.3",
         "surface_status": "Dry",
-        "wind_speed": "21.38",
-        "wind_gust": "43.62"
+        "wind_speed": "14.54",
+        "wind_gust": "38.36"
       }
     ],
     "roads": [
@@ -8570,7 +8570,7 @@
         "is_full_closure": false,
         "lat": 41.1398811340332,
         "lon": -112.061683654785,
-        "last_updated": 1798667975
+        "last_updated": 1798668995
       },
       {
         "id": 37264,
@@ -8583,7 +8583,7 @@
         "is_full_closure": false,
         "lat": 40.7536087036133,
         "lon": -111.57202911377,
-        "last_updated": 1798667975
+        "last_updated": 1798668995
       },
       {
         "id": 37356,
@@ -8596,7 +8596,7 @@
         "is_full_closure": false,
         "lat": 41.1846084594727,
         "lon": -112.011108398438,
-        "last_updated": 1798667975
+        "last_updated": 1798668995
       },
       {
         "id": 37551,
@@ -8609,7 +8609,7 @@
         "is_full_closure": false,
         "lat": 40.9791374206543,
         "lon": -111.898040771484,
-        "last_updated": 1798667975
+        "last_updated": 1798668995
       },
       {
         "id": 37552,
@@ -8622,7 +8622,7 @@
         "is_full_closure": false,
         "lat": 40.9654884338379,
         "lon": -111.890907287598,
-        "last_updated": 1798667975
+        "last_updated": 1798668995
       },
       {
         "id": 38315,
@@ -8635,7 +8635,7 @@
         "is_full_closure": false,
         "lat": 41.0032272338867,
         "lon": -111.92830657959,
-        "last_updated": 1798667975
+        "last_updated": 1798668995
       },
       {
         "id": 38319,
@@ -8648,7 +8648,7 @@
         "is_full_closure": false,
         "lat": 40.9887390136719,
         "lon": -111.901420593262,
-        "last_updated": 1798667975
+        "last_updated": 1798668995
       },
       {
         "id": 38320,
@@ -8661,7 +8661,7 @@
         "is_full_closure": false,
         "lat": 40.9921798706055,
         "lon": -111.903396606445,
-        "last_updated": 1798667975
+        "last_updated": 1798668995
       },
       {
         "id": 38332,
@@ -8674,7 +8674,7 @@
         "is_full_closure": false,
         "lat": 40.9791374206543,
         "lon": -111.898040771484,
-        "last_updated": 1798667975
+        "last_updated": 1798668995
       },
       {
         "id": 39014,
@@ -8687,7 +8687,7 @@
         "is_full_closure": false,
         "lat": 41.2544212341309,
         "lon": -111.85994720459,
-        "last_updated": 1798667975
+        "last_updated": 1798668995
       },
       {
         "id": 39113,
@@ -8700,7 +8700,7 @@
         "is_full_closure": false,
         "lat": 41.1372184753418,
         "lon": -111.862312316895,
-        "last_updated": 1798667975
+        "last_updated": 1798668995
       },
       {
         "id": 39247,
@@ -8713,7 +8713,7 @@
         "is_full_closure": false,
         "lat": 41.1396598815918,
         "lon": -111.853317260742,
-        "last_updated": 1798667975
+        "last_updated": 1798668995
       },
       {
         "id": 39534,
@@ -8726,7 +8726,7 @@
         "is_full_closure": false,
         "lat": 40.9892196655273,
         "lon": -111.905921936035,
-        "last_updated": 1798667975
+        "last_updated": 1798668995
       },
       {
         "id": 40967,
@@ -8752,7 +8752,7 @@
         "is_full_closure": false,
         "lat": 41.1835403442383,
         "lon": -112.014419555664,
-        "last_updated": 1798667975
+        "last_updated": 1798668995
       },
       {
         "id": 41147,
@@ -8765,7 +8765,7 @@
         "is_full_closure": false,
         "lat": 41.175121307373,
         "lon": -112.009948730469,
-        "last_updated": 1798667975
+        "last_updated": 1798668995
       },
       {
         "id": 41548,
@@ -8792,6 +8792,19 @@
         "lat": 41.988597869873,
         "lon": -112.194648742676,
         "last_updated": 1798664522
+      },
+      {
+        "id": 41714,
+        "type": "accidentsAndIncidents",
+        "subtype": "traffic incident",
+        "roadway": "I-15",
+        "direction": "Unknown",
+        "description": "Crash, NB I-15 S of 12300 S, Draper. No Lanes Blocked.",
+        "severity": "Minor",
+        "is_full_closure": false,
+        "lat": 40.5209465026855,
+        "lon": -111.890968322754,
+        "last_updated": 1798668991
       }
     ],
     "alerts": []
@@ -8800,11 +8813,11 @@
     {
       "id": "ogden_canyon",
       "name": "Ogden Canyon (SR-39)",
-      "current_speed": 40,
-      "free_flow_speed": 40,
-      "current_travel_time": 448,
-      "free_flow_travel_time": 448,
-      "confidence": 1,
+      "current_speed": 35,
+      "free_flow_speed": 39,
+      "current_travel_time": 512,
+      "free_flow_travel_time": 455,
+      "confidence": 0.95515,
       "road_closure": false,
       "coordinates": [
         [
@@ -12426,6 +12439,3406 @@
       ]
     },
     {
+      "id": "north_ogden_divide",
+      "name": "North Ogden Divide",
+      "current_speed": 35,
+      "free_flow_speed": 35,
+      "current_travel_time": 581,
+      "free_flow_travel_time": 581,
+      "confidence": 1,
+      "road_closure": false,
+      "coordinates": [
+        [
+          41.31725,
+          -111.94736
+        ],
+        [
+          41.31723,
+          -111.94705
+        ],
+        [
+          41.31722,
+          -111.94695
+        ],
+        [
+          41.31721,
+          -111.94693
+        ],
+        [
+          41.31718,
+          -111.94682
+        ],
+        [
+          41.31711,
+          -111.9466
+        ],
+        [
+          41.31707,
+          -111.94649
+        ],
+        [
+          41.31699,
+          -111.94624
+        ],
+        [
+          41.31697,
+          -111.94615
+        ],
+        [
+          41.31695,
+          -111.94602
+        ],
+        [
+          41.31694,
+          -111.94587
+        ],
+        [
+          41.31694,
+          -111.94521
+        ],
+        [
+          41.31695,
+          -111.94501
+        ],
+        [
+          41.31696,
+          -111.94489
+        ],
+        [
+          41.31697,
+          -111.94477
+        ],
+        [
+          41.31699,
+          -111.94462
+        ],
+        [
+          41.31701,
+          -111.94457
+        ],
+        [
+          41.31704,
+          -111.94448
+        ],
+        [
+          41.31708,
+          -111.94436
+        ],
+        [
+          41.31754,
+          -111.94317
+        ],
+        [
+          41.31767,
+          -111.94282
+        ],
+        [
+          41.31783,
+          -111.94248
+        ],
+        [
+          41.31789,
+          -111.94231
+        ],
+        [
+          41.31795,
+          -111.94214
+        ],
+        [
+          41.31799,
+          -111.94199
+        ],
+        [
+          41.31803,
+          -111.94178
+        ],
+        [
+          41.31806,
+          -111.94156
+        ],
+        [
+          41.3181,
+          -111.9412
+        ],
+        [
+          41.31812,
+          -111.94108
+        ],
+        [
+          41.31814,
+          -111.94082
+        ],
+        [
+          41.31819,
+          -111.94041
+        ],
+        [
+          41.31823,
+          -111.94005
+        ],
+        [
+          41.31824,
+          -111.93995
+        ],
+        [
+          41.31826,
+          -111.93976
+        ],
+        [
+          41.31829,
+          -111.93952
+        ],
+        [
+          41.31832,
+          -111.93928
+        ],
+        [
+          41.31835,
+          -111.93909
+        ],
+        [
+          41.3184,
+          -111.93872
+        ],
+        [
+          41.31844,
+          -111.93834
+        ],
+        [
+          41.31845,
+          -111.93819
+        ],
+        [
+          41.3185,
+          -111.93773
+        ],
+        [
+          41.31851,
+          -111.9376
+        ],
+        [
+          41.31851,
+          -111.93749
+        ],
+        [
+          41.31851,
+          -111.93741
+        ],
+        [
+          41.31851,
+          -111.93732
+        ],
+        [
+          41.31851,
+          -111.93724
+        ],
+        [
+          41.3185,
+          -111.93717
+        ],
+        [
+          41.31849,
+          -111.9371
+        ],
+        [
+          41.31848,
+          -111.93704
+        ],
+        [
+          41.31845,
+          -111.93695
+        ],
+        [
+          41.31843,
+          -111.93687
+        ],
+        [
+          41.31841,
+          -111.9368
+        ],
+        [
+          41.31838,
+          -111.93672
+        ],
+        [
+          41.31835,
+          -111.93666
+        ],
+        [
+          41.31831,
+          -111.93658
+        ],
+        [
+          41.31828,
+          -111.93651
+        ],
+        [
+          41.31823,
+          -111.93645
+        ],
+        [
+          41.3181,
+          -111.93625
+        ],
+        [
+          41.31801,
+          -111.93611
+        ],
+        [
+          41.31795,
+          -111.93602
+        ],
+        [
+          41.31791,
+          -111.93593
+        ],
+        [
+          41.31787,
+          -111.93587
+        ],
+        [
+          41.31784,
+          -111.9358
+        ],
+        [
+          41.31781,
+          -111.93572
+        ],
+        [
+          41.31777,
+          -111.9356
+        ],
+        [
+          41.31767,
+          -111.93526
+        ],
+        [
+          41.31761,
+          -111.93508
+        ],
+        [
+          41.31757,
+          -111.93493
+        ],
+        [
+          41.31754,
+          -111.93481
+        ],
+        [
+          41.31751,
+          -111.93468
+        ],
+        [
+          41.31748,
+          -111.93456
+        ],
+        [
+          41.31745,
+          -111.93446
+        ],
+        [
+          41.31742,
+          -111.93434
+        ],
+        [
+          41.31733,
+          -111.9341
+        ],
+        [
+          41.31723,
+          -111.93385
+        ],
+        [
+          41.31719,
+          -111.93376
+        ],
+        [
+          41.31714,
+          -111.93367
+        ],
+        [
+          41.3171,
+          -111.9336
+        ],
+        [
+          41.31706,
+          -111.93352
+        ],
+        [
+          41.31701,
+          -111.93345
+        ],
+        [
+          41.31697,
+          -111.93339
+        ],
+        [
+          41.31693,
+          -111.93334
+        ],
+        [
+          41.31689,
+          -111.93329
+        ],
+        [
+          41.31684,
+          -111.93323
+        ],
+        [
+          41.3168,
+          -111.93319
+        ],
+        [
+          41.31672,
+          -111.9331
+        ],
+        [
+          41.31657,
+          -111.93297
+        ],
+        [
+          41.31643,
+          -111.93284
+        ],
+        [
+          41.31626,
+          -111.93267
+        ],
+        [
+          41.31611,
+          -111.93253
+        ],
+        [
+          41.31605,
+          -111.93247
+        ],
+        [
+          41.31599,
+          -111.93241
+        ],
+        [
+          41.31593,
+          -111.93235
+        ],
+        [
+          41.31587,
+          -111.93229
+        ],
+        [
+          41.3158,
+          -111.93222
+        ],
+        [
+          41.31567,
+          -111.93207
+        ],
+        [
+          41.31553,
+          -111.93191
+        ],
+        [
+          41.31544,
+          -111.93179
+        ],
+        [
+          41.31538,
+          -111.9317
+        ],
+        [
+          41.3153,
+          -111.93155
+        ],
+        [
+          41.31523,
+          -111.93142
+        ],
+        [
+          41.31519,
+          -111.93136
+        ],
+        [
+          41.31514,
+          -111.93129
+        ],
+        [
+          41.31507,
+          -111.93121
+        ],
+        [
+          41.31499,
+          -111.93113
+        ],
+        [
+          41.3149,
+          -111.93107
+        ],
+        [
+          41.3148,
+          -111.93102
+        ],
+        [
+          41.31472,
+          -111.93098
+        ],
+        [
+          41.31462,
+          -111.93093
+        ],
+        [
+          41.31454,
+          -111.9309
+        ],
+        [
+          41.31447,
+          -111.93086
+        ],
+        [
+          41.31441,
+          -111.93082
+        ],
+        [
+          41.31434,
+          -111.93078
+        ],
+        [
+          41.31427,
+          -111.93072
+        ],
+        [
+          41.31419,
+          -111.93063
+        ],
+        [
+          41.31394,
+          -111.93037
+        ],
+        [
+          41.31381,
+          -111.93023
+        ],
+        [
+          41.31375,
+          -111.93015
+        ],
+        [
+          41.31368,
+          -111.93005
+        ],
+        [
+          41.3136,
+          -111.92994
+        ],
+        [
+          41.3135,
+          -111.9298
+        ],
+        [
+          41.31342,
+          -111.92969
+        ],
+        [
+          41.31319,
+          -111.92935
+        ],
+        [
+          41.31304,
+          -111.92912
+        ],
+        [
+          41.31299,
+          -111.92903
+        ],
+        [
+          41.31296,
+          -111.92896
+        ],
+        [
+          41.31293,
+          -111.92889
+        ],
+        [
+          41.3129,
+          -111.9288
+        ],
+        [
+          41.31288,
+          -111.92872
+        ],
+        [
+          41.31285,
+          -111.92862
+        ],
+        [
+          41.31283,
+          -111.92852
+        ],
+        [
+          41.31281,
+          -111.92838
+        ],
+        [
+          41.31275,
+          -111.92805
+        ],
+        [
+          41.31274,
+          -111.92796
+        ],
+        [
+          41.31271,
+          -111.92784
+        ],
+        [
+          41.31269,
+          -111.92775
+        ],
+        [
+          41.31258,
+          -111.92739
+        ],
+        [
+          41.31254,
+          -111.92726
+        ],
+        [
+          41.31251,
+          -111.92715
+        ],
+        [
+          41.31247,
+          -111.92703
+        ],
+        [
+          41.31244,
+          -111.92695
+        ],
+        [
+          41.31242,
+          -111.92688
+        ],
+        [
+          41.31241,
+          -111.92681
+        ],
+        [
+          41.3124,
+          -111.92675
+        ],
+        [
+          41.31239,
+          -111.92668
+        ],
+        [
+          41.31239,
+          -111.9266
+        ],
+        [
+          41.3124,
+          -111.92652
+        ],
+        [
+          41.31241,
+          -111.92645
+        ],
+        [
+          41.31243,
+          -111.92627
+        ],
+        [
+          41.31245,
+          -111.92612
+        ],
+        [
+          41.31245,
+          -111.92602
+        ],
+        [
+          41.31246,
+          -111.92591
+        ],
+        [
+          41.31246,
+          -111.92581
+        ],
+        [
+          41.31245,
+          -111.92573
+        ],
+        [
+          41.31244,
+          -111.92563
+        ],
+        [
+          41.31243,
+          -111.92554
+        ],
+        [
+          41.31241,
+          -111.92546
+        ],
+        [
+          41.31239,
+          -111.92537
+        ],
+        [
+          41.31237,
+          -111.92529
+        ],
+        [
+          41.31236,
+          -111.92522
+        ],
+        [
+          41.31235,
+          -111.92516
+        ],
+        [
+          41.31234,
+          -111.9251
+        ],
+        [
+          41.31234,
+          -111.92505
+        ],
+        [
+          41.31234,
+          -111.92501
+        ],
+        [
+          41.31233,
+          -111.92495
+        ],
+        [
+          41.31233,
+          -111.9249
+        ],
+        [
+          41.31234,
+          -111.92485
+        ],
+        [
+          41.31234,
+          -111.9248
+        ],
+        [
+          41.31235,
+          -111.92475
+        ],
+        [
+          41.31236,
+          -111.92471
+        ],
+        [
+          41.31237,
+          -111.92467
+        ],
+        [
+          41.31239,
+          -111.92463
+        ],
+        [
+          41.31241,
+          -111.9246
+        ],
+        [
+          41.31243,
+          -111.92457
+        ],
+        [
+          41.31254,
+          -111.92441
+        ],
+        [
+          41.31258,
+          -111.92435
+        ],
+        [
+          41.31261,
+          -111.9243
+        ],
+        [
+          41.31265,
+          -111.92422
+        ],
+        [
+          41.31267,
+          -111.92418
+        ],
+        [
+          41.31269,
+          -111.92412
+        ],
+        [
+          41.3127,
+          -111.92407
+        ],
+        [
+          41.31271,
+          -111.92401
+        ],
+        [
+          41.31272,
+          -111.92396
+        ],
+        [
+          41.31272,
+          -111.92392
+        ],
+        [
+          41.31272,
+          -111.92387
+        ],
+        [
+          41.31272,
+          -111.92382
+        ],
+        [
+          41.31271,
+          -111.92377
+        ],
+        [
+          41.3127,
+          -111.9237
+        ],
+        [
+          41.31269,
+          -111.92366
+        ],
+        [
+          41.31267,
+          -111.92361
+        ],
+        [
+          41.31264,
+          -111.92356
+        ],
+        [
+          41.31262,
+          -111.92353
+        ],
+        [
+          41.31259,
+          -111.92349
+        ],
+        [
+          41.31255,
+          -111.92344
+        ],
+        [
+          41.31251,
+          -111.92339
+        ],
+        [
+          41.31247,
+          -111.92335
+        ],
+        [
+          41.31244,
+          -111.92332
+        ],
+        [
+          41.31241,
+          -111.92329
+        ],
+        [
+          41.3122,
+          -111.92311
+        ],
+        [
+          41.31214,
+          -111.92305
+        ],
+        [
+          41.31209,
+          -111.923
+        ],
+        [
+          41.31204,
+          -111.92295
+        ],
+        [
+          41.312,
+          -111.92289
+        ],
+        [
+          41.31195,
+          -111.92282
+        ],
+        [
+          41.31192,
+          -111.92276
+        ],
+        [
+          41.31189,
+          -111.9227
+        ],
+        [
+          41.31186,
+          -111.92263
+        ],
+        [
+          41.31184,
+          -111.92258
+        ],
+        [
+          41.31182,
+          -111.9225
+        ],
+        [
+          41.31181,
+          -111.92244
+        ],
+        [
+          41.3118,
+          -111.92238
+        ],
+        [
+          41.31179,
+          -111.9223
+        ],
+        [
+          41.31179,
+          -111.92224
+        ],
+        [
+          41.31179,
+          -111.92218
+        ],
+        [
+          41.3118,
+          -111.92212
+        ],
+        [
+          41.31182,
+          -111.92206
+        ],
+        [
+          41.31184,
+          -111.922
+        ],
+        [
+          41.31186,
+          -111.92194
+        ],
+        [
+          41.31203,
+          -111.92162
+        ],
+        [
+          41.31205,
+          -111.92156
+        ],
+        [
+          41.31207,
+          -111.92149
+        ],
+        [
+          41.31209,
+          -111.92143
+        ],
+        [
+          41.3121,
+          -111.92138
+        ],
+        [
+          41.3121,
+          -111.92131
+        ],
+        [
+          41.3121,
+          -111.92126
+        ],
+        [
+          41.3121,
+          -111.9212
+        ],
+        [
+          41.31209,
+          -111.92114
+        ],
+        [
+          41.31208,
+          -111.92108
+        ],
+        [
+          41.31205,
+          -111.92101
+        ],
+        [
+          41.31203,
+          -111.92093
+        ],
+        [
+          41.312,
+          -111.92086
+        ],
+        [
+          41.31197,
+          -111.92078
+        ],
+        [
+          41.31194,
+          -111.9207
+        ],
+        [
+          41.31193,
+          -111.92063
+        ],
+        [
+          41.31191,
+          -111.92054
+        ],
+        [
+          41.3119,
+          -111.92047
+        ],
+        [
+          41.31189,
+          -111.92039
+        ],
+        [
+          41.31189,
+          -111.92031
+        ],
+        [
+          41.3119,
+          -111.91992
+        ],
+        [
+          41.3119,
+          -111.91986
+        ],
+        [
+          41.3119,
+          -111.91979
+        ],
+        [
+          41.31189,
+          -111.91972
+        ],
+        [
+          41.31182,
+          -111.91915
+        ],
+        [
+          41.31181,
+          -111.91908
+        ],
+        [
+          41.3118,
+          -111.91901
+        ],
+        [
+          41.3118,
+          -111.91894
+        ],
+        [
+          41.3118,
+          -111.91886
+        ],
+        [
+          41.31179,
+          -111.91879
+        ],
+        [
+          41.3118,
+          -111.91865
+        ],
+        [
+          41.3118,
+          -111.91857
+        ],
+        [
+          41.3118,
+          -111.91848
+        ],
+        [
+          41.31181,
+          -111.9184
+        ],
+        [
+          41.31183,
+          -111.91832
+        ],
+        [
+          41.31185,
+          -111.91824
+        ],
+        [
+          41.31187,
+          -111.91816
+        ],
+        [
+          41.31189,
+          -111.91807
+        ],
+        [
+          41.31191,
+          -111.91801
+        ],
+        [
+          41.31192,
+          -111.91794
+        ],
+        [
+          41.31193,
+          -111.91787
+        ],
+        [
+          41.31194,
+          -111.91779
+        ],
+        [
+          41.31194,
+          -111.9177
+        ],
+        [
+          41.31194,
+          -111.91759
+        ],
+        [
+          41.31195,
+          -111.91748
+        ],
+        [
+          41.31197,
+          -111.91737
+        ],
+        [
+          41.312,
+          -111.91721
+        ],
+        [
+          41.31205,
+          -111.91699
+        ],
+        [
+          41.31208,
+          -111.91684
+        ],
+        [
+          41.31212,
+          -111.91667
+        ],
+        [
+          41.31228,
+          -111.91621
+        ],
+        [
+          41.31234,
+          -111.91605
+        ],
+        [
+          41.31236,
+          -111.91597
+        ],
+        [
+          41.31237,
+          -111.91589
+        ],
+        [
+          41.31238,
+          -111.91582
+        ],
+        [
+          41.3124,
+          -111.91568
+        ],
+        [
+          41.31242,
+          -111.91559
+        ],
+        [
+          41.31244,
+          -111.9155
+        ],
+        [
+          41.31246,
+          -111.91544
+        ],
+        [
+          41.31249,
+          -111.91537
+        ],
+        [
+          41.31255,
+          -111.91522
+        ],
+        [
+          41.31262,
+          -111.91504
+        ],
+        [
+          41.31265,
+          -111.91494
+        ],
+        [
+          41.31267,
+          -111.91487
+        ],
+        [
+          41.31269,
+          -111.91477
+        ],
+        [
+          41.31275,
+          -111.91425
+        ],
+        [
+          41.31276,
+          -111.91411
+        ],
+        [
+          41.31278,
+          -111.91399
+        ],
+        [
+          41.31279,
+          -111.91388
+        ],
+        [
+          41.31281,
+          -111.9138
+        ],
+        [
+          41.31283,
+          -111.91371
+        ],
+        [
+          41.31286,
+          -111.91363
+        ],
+        [
+          41.31301,
+          -111.91321
+        ],
+        [
+          41.31305,
+          -111.91311
+        ],
+        [
+          41.3131,
+          -111.91299
+        ],
+        [
+          41.31315,
+          -111.91289
+        ],
+        [
+          41.31321,
+          -111.91277
+        ],
+        [
+          41.31327,
+          -111.91266
+        ],
+        [
+          41.31333,
+          -111.91254
+        ],
+        [
+          41.31337,
+          -111.91245
+        ],
+        [
+          41.31341,
+          -111.91237
+        ],
+        [
+          41.31343,
+          -111.91227
+        ],
+        [
+          41.31346,
+          -111.91217
+        ],
+        [
+          41.31349,
+          -111.91208
+        ],
+        [
+          41.31352,
+          -111.91199
+        ],
+        [
+          41.31355,
+          -111.9119
+        ],
+        [
+          41.31357,
+          -111.91182
+        ],
+        [
+          41.31361,
+          -111.91174
+        ],
+        [
+          41.31364,
+          -111.91166
+        ],
+        [
+          41.31368,
+          -111.91158
+        ],
+        [
+          41.31372,
+          -111.91151
+        ],
+        [
+          41.31377,
+          -111.91143
+        ],
+        [
+          41.31382,
+          -111.91135
+        ],
+        [
+          41.31387,
+          -111.91128
+        ],
+        [
+          41.31392,
+          -111.91121
+        ],
+        [
+          41.31469,
+          -111.91027
+        ],
+        [
+          41.31478,
+          -111.91016
+        ],
+        [
+          41.31484,
+          -111.91008
+        ],
+        [
+          41.31488,
+          -111.91001
+        ],
+        [
+          41.31494,
+          -111.90994
+        ],
+        [
+          41.31521,
+          -111.90948
+        ],
+        [
+          41.31525,
+          -111.90942
+        ],
+        [
+          41.31529,
+          -111.90936
+        ],
+        [
+          41.31533,
+          -111.90931
+        ],
+        [
+          41.31536,
+          -111.90925
+        ],
+        [
+          41.3154,
+          -111.90921
+        ],
+        [
+          41.31545,
+          -111.90916
+        ],
+        [
+          41.31549,
+          -111.90912
+        ],
+        [
+          41.31554,
+          -111.90909
+        ],
+        [
+          41.31561,
+          -111.90904
+        ],
+        [
+          41.31567,
+          -111.90901
+        ],
+        [
+          41.31584,
+          -111.90894
+        ],
+        [
+          41.31593,
+          -111.9089
+        ],
+        [
+          41.316,
+          -111.90888
+        ],
+        [
+          41.31608,
+          -111.90886
+        ],
+        [
+          41.31617,
+          -111.90884
+        ],
+        [
+          41.31624,
+          -111.90884
+        ],
+        [
+          41.31631,
+          -111.90884
+        ],
+        [
+          41.31638,
+          -111.90884
+        ],
+        [
+          41.31645,
+          -111.90885
+        ],
+        [
+          41.31671,
+          -111.90892
+        ],
+        [
+          41.31688,
+          -111.90897
+        ],
+        [
+          41.31703,
+          -111.909
+        ],
+        [
+          41.3171,
+          -111.90901
+        ],
+        [
+          41.31716,
+          -111.90902
+        ],
+        [
+          41.31724,
+          -111.90903
+        ],
+        [
+          41.31731,
+          -111.90903
+        ],
+        [
+          41.31737,
+          -111.90901
+        ],
+        [
+          41.31743,
+          -111.909
+        ],
+        [
+          41.31749,
+          -111.90897
+        ],
+        [
+          41.31757,
+          -111.90892
+        ],
+        [
+          41.31764,
+          -111.90888
+        ],
+        [
+          41.31771,
+          -111.90882
+        ],
+        [
+          41.31777,
+          -111.90876
+        ],
+        [
+          41.31782,
+          -111.9087
+        ],
+        [
+          41.31786,
+          -111.90864
+        ],
+        [
+          41.3179,
+          -111.90857
+        ],
+        [
+          41.31793,
+          -111.90851
+        ],
+        [
+          41.31796,
+          -111.90844
+        ],
+        [
+          41.31799,
+          -111.90836
+        ],
+        [
+          41.31801,
+          -111.90828
+        ],
+        [
+          41.31802,
+          -111.90819
+        ],
+        [
+          41.31803,
+          -111.9081
+        ],
+        [
+          41.31804,
+          -111.90802
+        ],
+        [
+          41.31804,
+          -111.90792
+        ],
+        [
+          41.31803,
+          -111.90783
+        ],
+        [
+          41.31802,
+          -111.90773
+        ],
+        [
+          41.31801,
+          -111.90764
+        ],
+        [
+          41.31799,
+          -111.90755
+        ],
+        [
+          41.31797,
+          -111.90745
+        ],
+        [
+          41.31795,
+          -111.90736
+        ],
+        [
+          41.31793,
+          -111.90726
+        ],
+        [
+          41.31792,
+          -111.90716
+        ],
+        [
+          41.31791,
+          -111.90708
+        ],
+        [
+          41.31791,
+          -111.90702
+        ],
+        [
+          41.3179,
+          -111.90697
+        ],
+        [
+          41.3179,
+          -111.9069
+        ],
+        [
+          41.31791,
+          -111.90685
+        ],
+        [
+          41.31791,
+          -111.90677
+        ],
+        [
+          41.31793,
+          -111.90669
+        ],
+        [
+          41.31795,
+          -111.90661
+        ],
+        [
+          41.31797,
+          -111.90654
+        ],
+        [
+          41.31799,
+          -111.90648
+        ],
+        [
+          41.31801,
+          -111.90642
+        ],
+        [
+          41.31804,
+          -111.90636
+        ],
+        [
+          41.31807,
+          -111.90629
+        ],
+        [
+          41.31811,
+          -111.90624
+        ],
+        [
+          41.31815,
+          -111.90618
+        ],
+        [
+          41.31857,
+          -111.90565
+        ],
+        [
+          41.31865,
+          -111.90556
+        ],
+        [
+          41.31869,
+          -111.9055
+        ],
+        [
+          41.31875,
+          -111.90542
+        ],
+        [
+          41.3188,
+          -111.90535
+        ],
+        [
+          41.31885,
+          -111.90527
+        ],
+        [
+          41.3189,
+          -111.9052
+        ],
+        [
+          41.31894,
+          -111.90512
+        ],
+        [
+          41.31928,
+          -111.90457
+        ],
+        [
+          41.31933,
+          -111.9045
+        ],
+        [
+          41.31938,
+          -111.90442
+        ],
+        [
+          41.31943,
+          -111.90436
+        ],
+        [
+          41.31949,
+          -111.90429
+        ],
+        [
+          41.31955,
+          -111.90423
+        ],
+        [
+          41.31961,
+          -111.90416
+        ],
+        [
+          41.31966,
+          -111.9041
+        ],
+        [
+          41.31972,
+          -111.90403
+        ],
+        [
+          41.31976,
+          -111.90398
+        ],
+        [
+          41.3198,
+          -111.90392
+        ],
+        [
+          41.31984,
+          -111.90385
+        ],
+        [
+          41.31988,
+          -111.90379
+        ],
+        [
+          41.3199,
+          -111.90372
+        ],
+        [
+          41.32005,
+          -111.90321
+        ],
+        [
+          41.32009,
+          -111.90309
+        ],
+        [
+          41.32012,
+          -111.90298
+        ],
+        [
+          41.32014,
+          -111.90287
+        ],
+        [
+          41.32016,
+          -111.90278
+        ],
+        [
+          41.32018,
+          -111.90268
+        ],
+        [
+          41.3202,
+          -111.9026
+        ],
+        [
+          41.3202,
+          -111.90252
+        ],
+        [
+          41.32021,
+          -111.90244
+        ],
+        [
+          41.32021,
+          -111.90234
+        ],
+        [
+          41.3202,
+          -111.90226
+        ],
+        [
+          41.32018,
+          -111.90215
+        ],
+        [
+          41.32017,
+          -111.90203
+        ],
+        [
+          41.32015,
+          -111.90193
+        ],
+        [
+          41.32014,
+          -111.90184
+        ],
+        [
+          41.32012,
+          -111.90175
+        ],
+        [
+          41.32011,
+          -111.90166
+        ],
+        [
+          41.32011,
+          -111.90157
+        ],
+        [
+          41.3201,
+          -111.90148
+        ],
+        [
+          41.3201,
+          -111.90136
+        ],
+        [
+          41.3201,
+          -111.90127
+        ],
+        [
+          41.3201,
+          -111.90117
+        ],
+        [
+          41.32011,
+          -111.90107
+        ],
+        [
+          41.32012,
+          -111.90094
+        ],
+        [
+          41.32014,
+          -111.9008
+        ],
+        [
+          41.32016,
+          -111.90067
+        ],
+        [
+          41.32017,
+          -111.90059
+        ],
+        [
+          41.32018,
+          -111.90049
+        ],
+        [
+          41.32019,
+          -111.90044
+        ],
+        [
+          41.32027,
+          -111.90001
+        ],
+        [
+          41.3203,
+          -111.89985
+        ],
+        [
+          41.32035,
+          -111.89965
+        ],
+        [
+          41.32045,
+          -111.89927
+        ],
+        [
+          41.32051,
+          -111.89903
+        ],
+        [
+          41.32056,
+          -111.89886
+        ],
+        [
+          41.32066,
+          -111.8985
+        ],
+        [
+          41.32069,
+          -111.89837
+        ],
+        [
+          41.32078,
+          -111.89788
+        ],
+        [
+          41.3208,
+          -111.89775
+        ],
+        [
+          41.32082,
+          -111.89765
+        ],
+        [
+          41.32083,
+          -111.89752
+        ],
+        [
+          41.32084,
+          -111.89739
+        ],
+        [
+          41.32085,
+          -111.89724
+        ],
+        [
+          41.32085,
+          -111.89709
+        ],
+        [
+          41.32087,
+          -111.89668
+        ],
+        [
+          41.32088,
+          -111.89659
+        ],
+        [
+          41.32089,
+          -111.89649
+        ],
+        [
+          41.3209,
+          -111.8964
+        ],
+        [
+          41.32091,
+          -111.89631
+        ],
+        [
+          41.32093,
+          -111.89621
+        ],
+        [
+          41.32095,
+          -111.89611
+        ],
+        [
+          41.32097,
+          -111.89603
+        ],
+        [
+          41.321,
+          -111.89593
+        ],
+        [
+          41.32119,
+          -111.89539
+        ],
+        [
+          41.32124,
+          -111.89527
+        ],
+        [
+          41.32127,
+          -111.89516
+        ],
+        [
+          41.3213,
+          -111.89504
+        ],
+        [
+          41.32133,
+          -111.89492
+        ],
+        [
+          41.32135,
+          -111.89479
+        ],
+        [
+          41.32136,
+          -111.8947
+        ],
+        [
+          41.32138,
+          -111.8946
+        ],
+        [
+          41.3214,
+          -111.89447
+        ],
+        [
+          41.32141,
+          -111.89434
+        ],
+        [
+          41.32144,
+          -111.89413
+        ],
+        [
+          41.32146,
+          -111.894
+        ],
+        [
+          41.32148,
+          -111.89389
+        ],
+        [
+          41.32151,
+          -111.89379
+        ],
+        [
+          41.32156,
+          -111.89357
+        ],
+        [
+          41.32169,
+          -111.89313
+        ],
+        [
+          41.32173,
+          -111.89302
+        ],
+        [
+          41.32177,
+          -111.89291
+        ],
+        [
+          41.32195,
+          -111.89245
+        ],
+        [
+          41.32199,
+          -111.89233
+        ],
+        [
+          41.32203,
+          -111.89224
+        ],
+        [
+          41.32205,
+          -111.89215
+        ],
+        [
+          41.32208,
+          -111.89203
+        ],
+        [
+          41.32211,
+          -111.89189
+        ],
+        [
+          41.32214,
+          -111.89176
+        ],
+        [
+          41.32224,
+          -111.89123
+        ],
+        [
+          41.32226,
+          -111.89113
+        ],
+        [
+          41.32229,
+          -111.89101
+        ],
+        [
+          41.32232,
+          -111.89091
+        ],
+        [
+          41.32235,
+          -111.8908
+        ],
+        [
+          41.32238,
+          -111.89071
+        ],
+        [
+          41.32241,
+          -111.89063
+        ],
+        [
+          41.32245,
+          -111.89056
+        ],
+        [
+          41.32249,
+          -111.89048
+        ],
+        [
+          41.32252,
+          -111.89043
+        ],
+        [
+          41.32257,
+          -111.89037
+        ],
+        [
+          41.32261,
+          -111.89032
+        ],
+        [
+          41.32266,
+          -111.89028
+        ],
+        [
+          41.32296,
+          -111.89007
+        ],
+        [
+          41.32302,
+          -111.89002
+        ],
+        [
+          41.32307,
+          -111.88997
+        ],
+        [
+          41.32312,
+          -111.88991
+        ],
+        [
+          41.32317,
+          -111.88985
+        ],
+        [
+          41.32321,
+          -111.8898
+        ],
+        [
+          41.32325,
+          -111.88975
+        ],
+        [
+          41.32331,
+          -111.88968
+        ],
+        [
+          41.32334,
+          -111.88963
+        ],
+        [
+          41.32338,
+          -111.88956
+        ],
+        [
+          41.32345,
+          -111.88949
+        ],
+        [
+          41.32351,
+          -111.88941
+        ],
+        [
+          41.32357,
+          -111.88935
+        ],
+        [
+          41.32361,
+          -111.8893
+        ],
+        [
+          41.32364,
+          -111.88928
+        ],
+        [
+          41.32368,
+          -111.88924
+        ],
+        [
+          41.32372,
+          -111.88921
+        ],
+        [
+          41.32376,
+          -111.88918
+        ],
+        [
+          41.32379,
+          -111.88916
+        ],
+        [
+          41.32383,
+          -111.88914
+        ],
+        [
+          41.32386,
+          -111.88912
+        ],
+        [
+          41.32391,
+          -111.8891
+        ],
+        [
+          41.32402,
+          -111.88905
+        ],
+        [
+          41.32438,
+          -111.88884
+        ],
+        [
+          41.32461,
+          -111.8887
+        ],
+        [
+          41.32465,
+          -111.88868
+        ],
+        [
+          41.32472,
+          -111.88865
+        ],
+        [
+          41.32478,
+          -111.88863
+        ],
+        [
+          41.32482,
+          -111.88861
+        ],
+        [
+          41.32486,
+          -111.8886
+        ],
+        [
+          41.32489,
+          -111.88859
+        ],
+        [
+          41.32493,
+          -111.88858
+        ],
+        [
+          41.32495,
+          -111.88858
+        ],
+        [
+          41.32499,
+          -111.88858
+        ],
+        [
+          41.32502,
+          -111.88858
+        ],
+        [
+          41.32507,
+          -111.88858
+        ],
+        [
+          41.32511,
+          -111.88858
+        ],
+        [
+          41.32515,
+          -111.88859
+        ],
+        [
+          41.3252,
+          -111.88859
+        ],
+        [
+          41.32524,
+          -111.8886
+        ],
+        [
+          41.32527,
+          -111.88861
+        ],
+        [
+          41.32541,
+          -111.88867
+        ],
+        [
+          41.32545,
+          -111.88869
+        ],
+        [
+          41.32549,
+          -111.88871
+        ],
+        [
+          41.32552,
+          -111.88873
+        ],
+        [
+          41.32556,
+          -111.88876
+        ],
+        [
+          41.32559,
+          -111.88878
+        ],
+        [
+          41.32563,
+          -111.88881
+        ],
+        [
+          41.32566,
+          -111.88884
+        ],
+        [
+          41.32578,
+          -111.88895
+        ],
+        [
+          41.32584,
+          -111.88901
+        ],
+        [
+          41.32589,
+          -111.88905
+        ],
+        [
+          41.32592,
+          -111.88907
+        ],
+        [
+          41.32606,
+          -111.88917
+        ],
+        [
+          41.3261,
+          -111.88919
+        ],
+        [
+          41.32613,
+          -111.88921
+        ],
+        [
+          41.32616,
+          -111.88922
+        ],
+        [
+          41.3262,
+          -111.88923
+        ],
+        [
+          41.32624,
+          -111.88924
+        ],
+        [
+          41.32627,
+          -111.88924
+        ],
+        [
+          41.32631,
+          -111.88925
+        ],
+        [
+          41.32634,
+          -111.88925
+        ],
+        [
+          41.32637,
+          -111.88925
+        ],
+        [
+          41.32641,
+          -111.88925
+        ],
+        [
+          41.32644,
+          -111.88924
+        ],
+        [
+          41.32647,
+          -111.88924
+        ],
+        [
+          41.32651,
+          -111.88922
+        ],
+        [
+          41.32654,
+          -111.88921
+        ],
+        [
+          41.32658,
+          -111.8892
+        ],
+        [
+          41.32661,
+          -111.88918
+        ],
+        [
+          41.32664,
+          -111.88917
+        ],
+        [
+          41.32666,
+          -111.88916
+        ],
+        [
+          41.3267,
+          -111.88914
+        ],
+        [
+          41.3268,
+          -111.88907
+        ],
+        [
+          41.32697,
+          -111.88897
+        ],
+        [
+          41.32701,
+          -111.88894
+        ],
+        [
+          41.32704,
+          -111.88891
+        ],
+        [
+          41.32708,
+          -111.88889
+        ],
+        [
+          41.32711,
+          -111.88886
+        ],
+        [
+          41.32714,
+          -111.88885
+        ],
+        [
+          41.32717,
+          -111.88883
+        ],
+        [
+          41.3272,
+          -111.88882
+        ],
+        [
+          41.32724,
+          -111.88881
+        ],
+        [
+          41.32727,
+          -111.88881
+        ],
+        [
+          41.32731,
+          -111.88881
+        ],
+        [
+          41.32734,
+          -111.88881
+        ],
+        [
+          41.32738,
+          -111.88881
+        ],
+        [
+          41.32742,
+          -111.88881
+        ],
+        [
+          41.32746,
+          -111.88881
+        ],
+        [
+          41.32752,
+          -111.88882
+        ],
+        [
+          41.32756,
+          -111.88882
+        ],
+        [
+          41.32761,
+          -111.88883
+        ],
+        [
+          41.32768,
+          -111.88884
+        ],
+        [
+          41.32785,
+          -111.88886
+        ],
+        [
+          41.32799,
+          -111.88888
+        ],
+        [
+          41.32803,
+          -111.88889
+        ],
+        [
+          41.32807,
+          -111.8889
+        ],
+        [
+          41.32811,
+          -111.88891
+        ],
+        [
+          41.32816,
+          -111.88893
+        ],
+        [
+          41.32819,
+          -111.88894
+        ],
+        [
+          41.32822,
+          -111.88895
+        ],
+        [
+          41.32825,
+          -111.88897
+        ],
+        [
+          41.32827,
+          -111.88898
+        ],
+        [
+          41.32829,
+          -111.889
+        ],
+        [
+          41.32832,
+          -111.88903
+        ],
+        [
+          41.32835,
+          -111.88905
+        ],
+        [
+          41.32838,
+          -111.88908
+        ],
+        [
+          41.3284,
+          -111.88911
+        ],
+        [
+          41.32843,
+          -111.88915
+        ],
+        [
+          41.32846,
+          -111.88918
+        ],
+        [
+          41.32849,
+          -111.88922
+        ],
+        [
+          41.32851,
+          -111.88925
+        ],
+        [
+          41.32863,
+          -111.88937
+        ],
+        [
+          41.32866,
+          -111.8894
+        ],
+        [
+          41.32869,
+          -111.88942
+        ],
+        [
+          41.32871,
+          -111.88944
+        ],
+        [
+          41.32874,
+          -111.88946
+        ],
+        [
+          41.32877,
+          -111.88948
+        ],
+        [
+          41.3288,
+          -111.88949
+        ],
+        [
+          41.32884,
+          -111.88951
+        ],
+        [
+          41.32888,
+          -111.88953
+        ],
+        [
+          41.32892,
+          -111.88954
+        ],
+        [
+          41.32895,
+          -111.88955
+        ],
+        [
+          41.32907,
+          -111.88961
+        ],
+        [
+          41.3291,
+          -111.88963
+        ],
+        [
+          41.32914,
+          -111.88965
+        ],
+        [
+          41.32917,
+          -111.88968
+        ],
+        [
+          41.32944,
+          -111.88987
+        ],
+        [
+          41.32948,
+          -111.88989
+        ],
+        [
+          41.32951,
+          -111.88991
+        ],
+        [
+          41.32955,
+          -111.88992
+        ],
+        [
+          41.32959,
+          -111.88994
+        ],
+        [
+          41.32963,
+          -111.88996
+        ],
+        [
+          41.32974,
+          -111.89001
+        ],
+        [
+          41.32979,
+          -111.89003
+        ],
+        [
+          41.32986,
+          -111.89007
+        ],
+        [
+          41.32992,
+          -111.89011
+        ],
+        [
+          41.32997,
+          -111.89014
+        ],
+        [
+          41.33003,
+          -111.89018
+        ],
+        [
+          41.33009,
+          -111.89022
+        ],
+        [
+          41.33036,
+          -111.89041
+        ],
+        [
+          41.33041,
+          -111.89045
+        ],
+        [
+          41.33045,
+          -111.89048
+        ],
+        [
+          41.33049,
+          -111.89051
+        ],
+        [
+          41.33053,
+          -111.89054
+        ],
+        [
+          41.33058,
+          -111.89057
+        ],
+        [
+          41.33062,
+          -111.89059
+        ],
+        [
+          41.33069,
+          -111.89062
+        ],
+        [
+          41.33074,
+          -111.89065
+        ],
+        [
+          41.33092,
+          -111.89074
+        ],
+        [
+          41.33115,
+          -111.89087
+        ],
+        [
+          41.33127,
+          -111.89093
+        ],
+        [
+          41.33152,
+          -111.89105
+        ],
+        [
+          41.33157,
+          -111.89108
+        ],
+        [
+          41.3317,
+          -111.89116
+        ],
+        [
+          41.33176,
+          -111.89119
+        ],
+        [
+          41.33182,
+          -111.89123
+        ],
+        [
+          41.3319,
+          -111.89129
+        ],
+        [
+          41.33206,
+          -111.8914
+        ],
+        [
+          41.33225,
+          -111.89154
+        ],
+        [
+          41.33258,
+          -111.89176
+        ],
+        [
+          41.33262,
+          -111.89179
+        ],
+        [
+          41.33266,
+          -111.89182
+        ],
+        [
+          41.3327,
+          -111.89185
+        ],
+        [
+          41.33294,
+          -111.89207
+        ],
+        [
+          41.33305,
+          -111.89216
+        ],
+        [
+          41.33322,
+          -111.8923
+        ],
+        [
+          41.33342,
+          -111.89247
+        ],
+        [
+          41.33356,
+          -111.89259
+        ],
+        [
+          41.33368,
+          -111.8927
+        ],
+        [
+          41.33373,
+          -111.89274
+        ],
+        [
+          41.33376,
+          -111.89276
+        ],
+        [
+          41.33379,
+          -111.89278
+        ],
+        [
+          41.33382,
+          -111.89279
+        ],
+        [
+          41.33386,
+          -111.8928
+        ],
+        [
+          41.3339,
+          -111.89281
+        ],
+        [
+          41.33393,
+          -111.89281
+        ],
+        [
+          41.33397,
+          -111.89281
+        ],
+        [
+          41.334,
+          -111.8928
+        ],
+        [
+          41.33403,
+          -111.8928
+        ],
+        [
+          41.33406,
+          -111.89279
+        ],
+        [
+          41.33409,
+          -111.89277
+        ],
+        [
+          41.33413,
+          -111.89275
+        ],
+        [
+          41.33416,
+          -111.89274
+        ],
+        [
+          41.33418,
+          -111.89272
+        ],
+        [
+          41.33421,
+          -111.89269
+        ],
+        [
+          41.33424,
+          -111.89266
+        ],
+        [
+          41.33427,
+          -111.89262
+        ],
+        [
+          41.33429,
+          -111.89258
+        ],
+        [
+          41.33432,
+          -111.89253
+        ],
+        [
+          41.33434,
+          -111.89249
+        ],
+        [
+          41.33436,
+          -111.89244
+        ],
+        [
+          41.33438,
+          -111.89238
+        ],
+        [
+          41.33445,
+          -111.89219
+        ],
+        [
+          41.33453,
+          -111.89195
+        ],
+        [
+          41.33461,
+          -111.89174
+        ],
+        [
+          41.33471,
+          -111.89145
+        ],
+        [
+          41.33476,
+          -111.89129
+        ],
+        [
+          41.33483,
+          -111.89108
+        ],
+        [
+          41.33486,
+          -111.89096
+        ],
+        [
+          41.33489,
+          -111.89086
+        ],
+        [
+          41.3349,
+          -111.89079
+        ],
+        [
+          41.33492,
+          -111.89071
+        ],
+        [
+          41.33493,
+          -111.89062
+        ],
+        [
+          41.33494,
+          -111.89053
+        ],
+        [
+          41.33495,
+          -111.89045
+        ],
+        [
+          41.33495,
+          -111.89037
+        ],
+        [
+          41.33495,
+          -111.89028
+        ],
+        [
+          41.33494,
+          -111.89004
+        ],
+        [
+          41.33493,
+          -111.8899
+        ],
+        [
+          41.33493,
+          -111.88976
+        ],
+        [
+          41.33492,
+          -111.8896
+        ],
+        [
+          41.3349,
+          -111.88943
+        ],
+        [
+          41.3349,
+          -111.88928
+        ],
+        [
+          41.33489,
+          -111.88911
+        ],
+        [
+          41.33489,
+          -111.8889
+        ],
+        [
+          41.3349,
+          -111.88877
+        ],
+        [
+          41.3349,
+          -111.88865
+        ],
+        [
+          41.33491,
+          -111.88849
+        ],
+        [
+          41.33492,
+          -111.88836
+        ],
+        [
+          41.33492,
+          -111.88827
+        ],
+        [
+          41.33492,
+          -111.88819
+        ],
+        [
+          41.33492,
+          -111.88812
+        ],
+        [
+          41.33491,
+          -111.88803
+        ],
+        [
+          41.33491,
+          -111.88796
+        ],
+        [
+          41.33491,
+          -111.88788
+        ],
+        [
+          41.3349,
+          -111.88781
+        ],
+        [
+          41.3349,
+          -111.88775
+        ],
+        [
+          41.33489,
+          -111.88767
+        ],
+        [
+          41.33488,
+          -111.88761
+        ],
+        [
+          41.33487,
+          -111.88755
+        ],
+        [
+          41.33487,
+          -111.88749
+        ],
+        [
+          41.33486,
+          -111.88743
+        ],
+        [
+          41.33484,
+          -111.88737
+        ],
+        [
+          41.33483,
+          -111.8873
+        ],
+        [
+          41.33478,
+          -111.88708
+        ],
+        [
+          41.33477,
+          -111.88703
+        ],
+        [
+          41.3347,
+          -111.8868
+        ],
+        [
+          41.33469,
+          -111.88676
+        ],
+        [
+          41.33468,
+          -111.8867
+        ],
+        [
+          41.33467,
+          -111.88666
+        ],
+        [
+          41.33466,
+          -111.88661
+        ],
+        [
+          41.33465,
+          -111.88656
+        ],
+        [
+          41.33464,
+          -111.88651
+        ],
+        [
+          41.33463,
+          -111.88646
+        ],
+        [
+          41.33463,
+          -111.88641
+        ],
+        [
+          41.33463,
+          -111.88622
+        ],
+        [
+          41.33463,
+          -111.88615
+        ],
+        [
+          41.33463,
+          -111.88608
+        ],
+        [
+          41.33464,
+          -111.88602
+        ],
+        [
+          41.33464,
+          -111.88595
+        ],
+        [
+          41.33464,
+          -111.88589
+        ],
+        [
+          41.33467,
+          -111.88553
+        ],
+        [
+          41.33468,
+          -111.88543
+        ],
+        [
+          41.33469,
+          -111.88531
+        ],
+        [
+          41.3347,
+          -111.8852
+        ],
+        [
+          41.33471,
+          -111.88507
+        ],
+        [
+          41.33471,
+          -111.88498
+        ],
+        [
+          41.33472,
+          -111.88489
+        ],
+        [
+          41.33473,
+          -111.88482
+        ],
+        [
+          41.33474,
+          -111.88476
+        ],
+        [
+          41.33474,
+          -111.88469
+        ],
+        [
+          41.33475,
+          -111.88463
+        ],
+        [
+          41.33476,
+          -111.88458
+        ],
+        [
+          41.33478,
+          -111.88453
+        ],
+        [
+          41.33479,
+          -111.88448
+        ],
+        [
+          41.33481,
+          -111.88441
+        ],
+        [
+          41.33483,
+          -111.88434
+        ],
+        [
+          41.33486,
+          -111.88427
+        ],
+        [
+          41.3349,
+          -111.88418
+        ],
+        [
+          41.33494,
+          -111.8841
+        ],
+        [
+          41.33499,
+          -111.88399
+        ],
+        [
+          41.33505,
+          -111.8839
+        ],
+        [
+          41.3351,
+          -111.88381
+        ],
+        [
+          41.33514,
+          -111.88374
+        ],
+        [
+          41.33516,
+          -111.8837
+        ],
+        [
+          41.33518,
+          -111.88366
+        ],
+        [
+          41.33519,
+          -111.88362
+        ],
+        [
+          41.33521,
+          -111.88358
+        ],
+        [
+          41.33522,
+          -111.88354
+        ],
+        [
+          41.33523,
+          -111.8835
+        ],
+        [
+          41.33523,
+          -111.88346
+        ],
+        [
+          41.33524,
+          -111.88341
+        ],
+        [
+          41.33524,
+          -111.88337
+        ],
+        [
+          41.33524,
+          -111.88332
+        ],
+        [
+          41.33524,
+          -111.88329
+        ],
+        [
+          41.33524,
+          -111.88322
+        ],
+        [
+          41.33523,
+          -111.88316
+        ],
+        [
+          41.33523,
+          -111.8831
+        ],
+        [
+          41.33522,
+          -111.88304
+        ],
+        [
+          41.33521,
+          -111.88299
+        ],
+        [
+          41.33518,
+          -111.88282
+        ],
+        [
+          41.33516,
+          -111.88272
+        ],
+        [
+          41.33514,
+          -111.88262
+        ],
+        [
+          41.33513,
+          -111.88253
+        ],
+        [
+          41.33511,
+          -111.88246
+        ],
+        [
+          41.3351,
+          -111.88238
+        ],
+        [
+          41.33507,
+          -111.88227
+        ],
+        [
+          41.33505,
+          -111.88217
+        ],
+        [
+          41.33503,
+          -111.88208
+        ],
+        [
+          41.33501,
+          -111.88199
+        ],
+        [
+          41.335,
+          -111.88195
+        ],
+        [
+          41.33498,
+          -111.88191
+        ],
+        [
+          41.33495,
+          -111.88181
+        ],
+        [
+          41.33493,
+          -111.88175
+        ],
+        [
+          41.33491,
+          -111.88171
+        ],
+        [
+          41.3349,
+          -111.88166
+        ],
+        [
+          41.33488,
+          -111.88162
+        ],
+        [
+          41.33485,
+          -111.88157
+        ],
+        [
+          41.33472,
+          -111.88135
+        ],
+        [
+          41.3347,
+          -111.88131
+        ],
+        [
+          41.33467,
+          -111.88127
+        ],
+        [
+          41.33464,
+          -111.88123
+        ],
+        [
+          41.33456,
+          -111.88114
+        ],
+        [
+          41.33444,
+          -111.88099
+        ],
+        [
+          41.33423,
+          -111.88076
+        ],
+        [
+          41.33403,
+          -111.88053
+        ],
+        [
+          41.33393,
+          -111.88041
+        ],
+        [
+          41.3338,
+          -111.88026
+        ],
+        [
+          41.33377,
+          -111.88021
+        ],
+        [
+          41.33373,
+          -111.88016
+        ],
+        [
+          41.3337,
+          -111.88012
+        ],
+        [
+          41.33367,
+          -111.88009
+        ],
+        [
+          41.33365,
+          -111.88005
+        ],
+        [
+          41.33362,
+          -111.88001
+        ],
+        [
+          41.3336,
+          -111.87996
+        ],
+        [
+          41.33357,
+          -111.87992
+        ],
+        [
+          41.33354,
+          -111.87985
+        ],
+        [
+          41.33351,
+          -111.87977
+        ],
+        [
+          41.3335,
+          -111.87971
+        ],
+        [
+          41.33348,
+          -111.87965
+        ],
+        [
+          41.33347,
+          -111.87957
+        ],
+        [
+          41.33345,
+          -111.87947
+        ],
+        [
+          41.33344,
+          -111.87936
+        ],
+        [
+          41.33343,
+          -111.87926
+        ],
+        [
+          41.33343,
+          -111.87913
+        ],
+        [
+          41.33344,
+          -111.87885
+        ],
+        [
+          41.33344,
+          -111.87852
+        ],
+        [
+          41.33344,
+          -111.87833
+        ],
+        [
+          41.33344,
+          -111.87764
+        ],
+        [
+          41.33344,
+          -111.87717
+        ],
+        [
+          41.33342,
+          -111.87519
+        ],
+        [
+          41.33341,
+          -111.87321
+        ],
+        [
+          41.33341,
+          -111.87158
+        ],
+        [
+          41.33341,
+          -111.87131
+        ],
+        [
+          41.33342,
+          -111.86971
+        ],
+        [
+          41.33342,
+          -111.86926
+        ],
+        [
+          41.33345,
+          -111.86872
+        ]
+      ]
+    },
+    {
       "id": "huntsville_sr39",
       "name": "Huntsville (SR-39)",
       "current_speed": 48,
@@ -12686,6 +16099,2050 @@
         [
           41.24795,
           -111.77638
+        ]
+      ]
+    },
+    {
+      "id": "eden_sr158",
+      "name": "Eden / Powder Mtn Rd (SR-158)",
+      "current_speed": 43,
+      "free_flow_speed": 43,
+      "current_travel_time": 763,
+      "free_flow_travel_time": 763,
+      "confidence": 1,
+      "road_closure": false,
+      "coordinates": [
+        [
+          41.26245,
+          -111.76131
+        ],
+        [
+          41.26249,
+          -111.76133
+        ],
+        [
+          41.26256,
+          -111.76138
+        ],
+        [
+          41.26264,
+          -111.76141
+        ],
+        [
+          41.26269,
+          -111.76144
+        ],
+        [
+          41.26277,
+          -111.76146
+        ],
+        [
+          41.26286,
+          -111.76148
+        ],
+        [
+          41.26292,
+          -111.76149
+        ],
+        [
+          41.26312,
+          -111.76152
+        ],
+        [
+          41.26317,
+          -111.76152
+        ],
+        [
+          41.26325,
+          -111.76154
+        ],
+        [
+          41.2633,
+          -111.76158
+        ],
+        [
+          41.2634,
+          -111.76158
+        ],
+        [
+          41.2636,
+          -111.76159
+        ],
+        [
+          41.26367,
+          -111.7616
+        ],
+        [
+          41.26424,
+          -111.76163
+        ],
+        [
+          41.26618,
+          -111.76171
+        ],
+        [
+          41.26623,
+          -111.76172
+        ],
+        [
+          41.2663,
+          -111.76172
+        ],
+        [
+          41.26636,
+          -111.76173
+        ],
+        [
+          41.26642,
+          -111.76174
+        ],
+        [
+          41.26648,
+          -111.76176
+        ],
+        [
+          41.26654,
+          -111.76177
+        ],
+        [
+          41.2666,
+          -111.7618
+        ],
+        [
+          41.26669,
+          -111.76183
+        ],
+        [
+          41.26686,
+          -111.76194
+        ],
+        [
+          41.26692,
+          -111.76198
+        ],
+        [
+          41.26698,
+          -111.76203
+        ],
+        [
+          41.26703,
+          -111.76207
+        ],
+        [
+          41.26709,
+          -111.76212
+        ],
+        [
+          41.26713,
+          -111.76216
+        ],
+        [
+          41.26717,
+          -111.76221
+        ],
+        [
+          41.26722,
+          -111.76227
+        ],
+        [
+          41.26727,
+          -111.76232
+        ],
+        [
+          41.26731,
+          -111.76238
+        ],
+        [
+          41.26735,
+          -111.76245
+        ],
+        [
+          41.2674,
+          -111.76253
+        ],
+        [
+          41.26744,
+          -111.7626
+        ],
+        [
+          41.26748,
+          -111.76267
+        ],
+        [
+          41.26751,
+          -111.76274
+        ],
+        [
+          41.26755,
+          -111.76282
+        ],
+        [
+          41.26758,
+          -111.7629
+        ],
+        [
+          41.26761,
+          -111.76299
+        ],
+        [
+          41.26764,
+          -111.76308
+        ],
+        [
+          41.26766,
+          -111.76315
+        ],
+        [
+          41.26767,
+          -111.76324
+        ],
+        [
+          41.2677,
+          -111.76337
+        ],
+        [
+          41.26771,
+          -111.76346
+        ],
+        [
+          41.26772,
+          -111.76354
+        ],
+        [
+          41.26772,
+          -111.76361
+        ],
+        [
+          41.26772,
+          -111.76369
+        ],
+        [
+          41.26773,
+          -111.76376
+        ],
+        [
+          41.26773,
+          -111.76385
+        ],
+        [
+          41.26773,
+          -111.76395
+        ],
+        [
+          41.26773,
+          -111.76407
+        ],
+        [
+          41.26772,
+          -111.7649
+        ],
+        [
+          41.2677,
+          -111.76597
+        ],
+        [
+          41.2677,
+          -111.76609
+        ],
+        [
+          41.2677,
+          -111.7664
+        ],
+        [
+          41.26768,
+          -111.76717
+        ],
+        [
+          41.26767,
+          -111.76802
+        ],
+        [
+          41.26766,
+          -111.7695
+        ],
+        [
+          41.26766,
+          -111.76992
+        ],
+        [
+          41.26764,
+          -111.77076
+        ],
+        [
+          41.26763,
+          -111.77126
+        ],
+        [
+          41.26761,
+          -111.77246
+        ],
+        [
+          41.26761,
+          -111.77302
+        ],
+        [
+          41.2676,
+          -111.77324
+        ],
+        [
+          41.2676,
+          -111.7734
+        ],
+        [
+          41.26759,
+          -111.77451
+        ],
+        [
+          41.26759,
+          -111.7746
+        ],
+        [
+          41.26759,
+          -111.77468
+        ],
+        [
+          41.2676,
+          -111.77476
+        ],
+        [
+          41.26761,
+          -111.77485
+        ],
+        [
+          41.26762,
+          -111.77493
+        ],
+        [
+          41.26763,
+          -111.77502
+        ],
+        [
+          41.26765,
+          -111.77509
+        ],
+        [
+          41.26767,
+          -111.77518
+        ],
+        [
+          41.2677,
+          -111.77527
+        ],
+        [
+          41.26773,
+          -111.77537
+        ],
+        [
+          41.26776,
+          -111.77546
+        ],
+        [
+          41.26779,
+          -111.77554
+        ],
+        [
+          41.26782,
+          -111.77561
+        ],
+        [
+          41.26786,
+          -111.77569
+        ],
+        [
+          41.2679,
+          -111.77576
+        ],
+        [
+          41.26794,
+          -111.77582
+        ],
+        [
+          41.26797,
+          -111.77587
+        ],
+        [
+          41.26801,
+          -111.77594
+        ],
+        [
+          41.26805,
+          -111.77598
+        ],
+        [
+          41.2681,
+          -111.77605
+        ],
+        [
+          41.26829,
+          -111.77624
+        ],
+        [
+          41.26834,
+          -111.77628
+        ],
+        [
+          41.26839,
+          -111.77632
+        ],
+        [
+          41.26843,
+          -111.77635
+        ],
+        [
+          41.26848,
+          -111.77638
+        ],
+        [
+          41.26852,
+          -111.77641
+        ],
+        [
+          41.26858,
+          -111.77644
+        ],
+        [
+          41.26863,
+          -111.77647
+        ],
+        [
+          41.26868,
+          -111.77649
+        ],
+        [
+          41.26874,
+          -111.77651
+        ],
+        [
+          41.26879,
+          -111.77653
+        ],
+        [
+          41.26884,
+          -111.77654
+        ],
+        [
+          41.2689,
+          -111.77656
+        ],
+        [
+          41.26895,
+          -111.77657
+        ],
+        [
+          41.26915,
+          -111.77661
+        ],
+        [
+          41.27073,
+          -111.7769
+        ],
+        [
+          41.27088,
+          -111.77692
+        ],
+        [
+          41.27123,
+          -111.77698
+        ],
+        [
+          41.27135,
+          -111.777
+        ],
+        [
+          41.27169,
+          -111.77707
+        ],
+        [
+          41.27209,
+          -111.77713
+        ],
+        [
+          41.27236,
+          -111.77714
+        ],
+        [
+          41.2725,
+          -111.77714
+        ],
+        [
+          41.27329,
+          -111.77715
+        ],
+        [
+          41.27347,
+          -111.77715
+        ],
+        [
+          41.27538,
+          -111.77713
+        ],
+        [
+          41.27602,
+          -111.77713
+        ],
+        [
+          41.27659,
+          -111.77712
+        ],
+        [
+          41.27727,
+          -111.77712
+        ],
+        [
+          41.27731,
+          -111.77712
+        ],
+        [
+          41.27802,
+          -111.77712
+        ],
+        [
+          41.2794,
+          -111.77712
+        ],
+        [
+          41.27977,
+          -111.77711
+        ],
+        [
+          41.28046,
+          -111.7771
+        ],
+        [
+          41.2805,
+          -111.7771
+        ],
+        [
+          41.2813,
+          -111.77711
+        ],
+        [
+          41.2817,
+          -111.77712
+        ],
+        [
+          41.28209,
+          -111.77711
+        ],
+        [
+          41.28213,
+          -111.77711
+        ],
+        [
+          41.28248,
+          -111.77711
+        ],
+        [
+          41.28293,
+          -111.7771
+        ],
+        [
+          41.28358,
+          -111.7771
+        ],
+        [
+          41.28487,
+          -111.77708
+        ],
+        [
+          41.2851,
+          -111.77708
+        ],
+        [
+          41.28573,
+          -111.77708
+        ],
+        [
+          41.28649,
+          -111.77707
+        ],
+        [
+          41.28762,
+          -111.77706
+        ],
+        [
+          41.28853,
+          -111.77706
+        ],
+        [
+          41.28869,
+          -111.77706
+        ],
+        [
+          41.28967,
+          -111.77705
+        ],
+        [
+          41.28987,
+          -111.77705
+        ],
+        [
+          41.29056,
+          -111.77706
+        ],
+        [
+          41.29068,
+          -111.77707
+        ],
+        [
+          41.29075,
+          -111.77708
+        ],
+        [
+          41.29087,
+          -111.7771
+        ],
+        [
+          41.29097,
+          -111.77712
+        ],
+        [
+          41.29118,
+          -111.77718
+        ],
+        [
+          41.29124,
+          -111.77721
+        ],
+        [
+          41.29133,
+          -111.77724
+        ],
+        [
+          41.29141,
+          -111.77728
+        ],
+        [
+          41.29153,
+          -111.77734
+        ],
+        [
+          41.2916,
+          -111.77738
+        ],
+        [
+          41.29167,
+          -111.77742
+        ],
+        [
+          41.29177,
+          -111.77748
+        ],
+        [
+          41.29185,
+          -111.77754
+        ],
+        [
+          41.292,
+          -111.77768
+        ],
+        [
+          41.2921,
+          -111.77777
+        ],
+        [
+          41.2922,
+          -111.77788
+        ],
+        [
+          41.29229,
+          -111.77798
+        ],
+        [
+          41.29237,
+          -111.77809
+        ],
+        [
+          41.29244,
+          -111.77817
+        ],
+        [
+          41.29252,
+          -111.77829
+        ],
+        [
+          41.29259,
+          -111.77839
+        ],
+        [
+          41.29266,
+          -111.77853
+        ],
+        [
+          41.29276,
+          -111.77872
+        ],
+        [
+          41.29282,
+          -111.77886
+        ],
+        [
+          41.29287,
+          -111.77901
+        ],
+        [
+          41.29291,
+          -111.77912
+        ],
+        [
+          41.29294,
+          -111.77919
+        ],
+        [
+          41.29297,
+          -111.77929
+        ],
+        [
+          41.29299,
+          -111.77937
+        ],
+        [
+          41.29304,
+          -111.77953
+        ],
+        [
+          41.29306,
+          -111.77964
+        ],
+        [
+          41.29308,
+          -111.77969
+        ],
+        [
+          41.2931,
+          -111.77979
+        ],
+        [
+          41.29316,
+          -111.78015
+        ],
+        [
+          41.29316,
+          -111.78095
+        ],
+        [
+          41.29316,
+          -111.78128
+        ],
+        [
+          41.29317,
+          -111.7817
+        ],
+        [
+          41.29317,
+          -111.78263
+        ],
+        [
+          41.29317,
+          -111.78334
+        ],
+        [
+          41.29317,
+          -111.78343
+        ],
+        [
+          41.29317,
+          -111.78367
+        ],
+        [
+          41.29311,
+          -111.78433
+        ],
+        [
+          41.29312,
+          -111.78635
+        ],
+        [
+          41.29312,
+          -111.78734
+        ],
+        [
+          41.29312,
+          -111.78958
+        ],
+        [
+          41.29312,
+          -111.7898
+        ],
+        [
+          41.29312,
+          -111.79305
+        ],
+        [
+          41.29312,
+          -111.79371
+        ],
+        [
+          41.29313,
+          -111.79409
+        ],
+        [
+          41.29314,
+          -111.79602
+        ],
+        [
+          41.29315,
+          -111.79722
+        ],
+        [
+          41.29315,
+          -111.79897
+        ],
+        [
+          41.29315,
+          -111.79911
+        ],
+        [
+          41.29315,
+          -111.80057
+        ],
+        [
+          41.29315,
+          -111.80079
+        ],
+        [
+          41.29315,
+          -111.8018
+        ],
+        [
+          41.29316,
+          -111.80352
+        ],
+        [
+          41.29316,
+          -111.80374
+        ],
+        [
+          41.29317,
+          -111.80503
+        ],
+        [
+          41.29317,
+          -111.80616
+        ],
+        [
+          41.29319,
+          -111.80751
+        ],
+        [
+          41.2932,
+          -111.80827
+        ],
+        [
+          41.2932,
+          -111.80877
+        ],
+        [
+          41.2932,
+          -111.80944
+        ],
+        [
+          41.2932,
+          -111.80976
+        ],
+        [
+          41.2932,
+          -111.81048
+        ],
+        [
+          41.29319,
+          -111.81078
+        ],
+        [
+          41.29318,
+          -111.81129
+        ],
+        [
+          41.29318,
+          -111.81157
+        ],
+        [
+          41.29318,
+          -111.81251
+        ],
+        [
+          41.29319,
+          -111.81298
+        ],
+        [
+          41.29321,
+          -111.81417
+        ],
+        [
+          41.29322,
+          -111.81519
+        ],
+        [
+          41.29324,
+          -111.81554
+        ],
+        [
+          41.29338,
+          -111.81558
+        ],
+        [
+          41.29388,
+          -111.8156
+        ],
+        [
+          41.29496,
+          -111.81553
+        ],
+        [
+          41.29536,
+          -111.81551
+        ],
+        [
+          41.29678,
+          -111.81544
+        ],
+        [
+          41.29694,
+          -111.81543
+        ],
+        [
+          41.297,
+          -111.81543
+        ],
+        [
+          41.29765,
+          -111.8154
+        ],
+        [
+          41.29795,
+          -111.81539
+        ],
+        [
+          41.29869,
+          -111.81535
+        ],
+        [
+          41.2989,
+          -111.81535
+        ],
+        [
+          41.29921,
+          -111.81534
+        ],
+        [
+          41.29947,
+          -111.81533
+        ],
+        [
+          41.29975,
+          -111.81532
+        ],
+        [
+          41.30008,
+          -111.8153
+        ],
+        [
+          41.30043,
+          -111.8153
+        ],
+        [
+          41.30053,
+          -111.81532
+        ],
+        [
+          41.3006,
+          -111.81538
+        ],
+        [
+          41.30067,
+          -111.81545
+        ],
+        [
+          41.30073,
+          -111.81554
+        ],
+        [
+          41.30074,
+          -111.81636
+        ],
+        [
+          41.30074,
+          -111.81679
+        ],
+        [
+          41.30075,
+          -111.8174
+        ],
+        [
+          41.30078,
+          -111.81761
+        ],
+        [
+          41.30083,
+          -111.81779
+        ],
+        [
+          41.30092,
+          -111.81796
+        ],
+        [
+          41.30095,
+          -111.81802
+        ],
+        [
+          41.30105,
+          -111.81816
+        ],
+        [
+          41.30108,
+          -111.81821
+        ],
+        [
+          41.30129,
+          -111.81842
+        ],
+        [
+          41.30266,
+          -111.81967
+        ],
+        [
+          41.30362,
+          -111.82057
+        ],
+        [
+          41.30382,
+          -111.82081
+        ],
+        [
+          41.30395,
+          -111.82101
+        ],
+        [
+          41.30402,
+          -111.82119
+        ],
+        [
+          41.30407,
+          -111.82137
+        ],
+        [
+          41.30411,
+          -111.82175
+        ],
+        [
+          41.30412,
+          -111.82181
+        ],
+        [
+          41.30411,
+          -111.82195
+        ],
+        [
+          41.30412,
+          -111.82214
+        ],
+        [
+          41.30413,
+          -111.82258
+        ],
+        [
+          41.30413,
+          -111.8234
+        ],
+        [
+          41.30414,
+          -111.82392
+        ],
+        [
+          41.30418,
+          -111.82433
+        ],
+        [
+          41.30421,
+          -111.82458
+        ],
+        [
+          41.3043,
+          -111.82499
+        ],
+        [
+          41.30443,
+          -111.82546
+        ],
+        [
+          41.30458,
+          -111.82591
+        ],
+        [
+          41.30469,
+          -111.82625
+        ],
+        [
+          41.30475,
+          -111.8264
+        ],
+        [
+          41.30486,
+          -111.82664
+        ],
+        [
+          41.30494,
+          -111.8268
+        ],
+        [
+          41.30503,
+          -111.82697
+        ],
+        [
+          41.30519,
+          -111.82724
+        ],
+        [
+          41.30528,
+          -111.82738
+        ],
+        [
+          41.30537,
+          -111.82752
+        ],
+        [
+          41.30539,
+          -111.82756
+        ],
+        [
+          41.30551,
+          -111.82771
+        ],
+        [
+          41.30564,
+          -111.82789
+        ],
+        [
+          41.30575,
+          -111.82804
+        ],
+        [
+          41.30592,
+          -111.82826
+        ],
+        [
+          41.30595,
+          -111.82829
+        ],
+        [
+          41.30606,
+          -111.82843
+        ],
+        [
+          41.30614,
+          -111.82854
+        ],
+        [
+          41.3062,
+          -111.82862
+        ],
+        [
+          41.30628,
+          -111.82873
+        ],
+        [
+          41.30642,
+          -111.82891
+        ],
+        [
+          41.30677,
+          -111.82932
+        ],
+        [
+          41.30696,
+          -111.82956
+        ],
+        [
+          41.30701,
+          -111.82963
+        ],
+        [
+          41.30717,
+          -111.82986
+        ],
+        [
+          41.30725,
+          -111.82997
+        ],
+        [
+          41.30808,
+          -111.83105
+        ],
+        [
+          41.30905,
+          -111.83232
+        ],
+        [
+          41.3092,
+          -111.8325
+        ],
+        [
+          41.30947,
+          -111.83282
+        ],
+        [
+          41.31022,
+          -111.83372
+        ],
+        [
+          41.31048,
+          -111.83403
+        ],
+        [
+          41.31065,
+          -111.8342
+        ],
+        [
+          41.31083,
+          -111.83438
+        ],
+        [
+          41.31111,
+          -111.83469
+        ],
+        [
+          41.31126,
+          -111.83486
+        ],
+        [
+          41.31145,
+          -111.83508
+        ],
+        [
+          41.31165,
+          -111.8353
+        ],
+        [
+          41.31181,
+          -111.83549
+        ],
+        [
+          41.31203,
+          -111.83575
+        ],
+        [
+          41.31222,
+          -111.83604
+        ],
+        [
+          41.31245,
+          -111.83639
+        ],
+        [
+          41.31256,
+          -111.8366
+        ],
+        [
+          41.31265,
+          -111.8368
+        ],
+        [
+          41.31269,
+          -111.83687
+        ],
+        [
+          41.3128,
+          -111.83716
+        ],
+        [
+          41.31289,
+          -111.83741
+        ],
+        [
+          41.31296,
+          -111.83764
+        ],
+        [
+          41.31301,
+          -111.83784
+        ],
+        [
+          41.31306,
+          -111.83806
+        ],
+        [
+          41.3131,
+          -111.83825
+        ],
+        [
+          41.31313,
+          -111.8384
+        ],
+        [
+          41.31321,
+          -111.83891
+        ],
+        [
+          41.31326,
+          -111.83933
+        ],
+        [
+          41.31328,
+          -111.83948
+        ],
+        [
+          41.3133,
+          -111.83962
+        ],
+        [
+          41.31343,
+          -111.84053
+        ],
+        [
+          41.31343,
+          -111.84055
+        ],
+        [
+          41.31349,
+          -111.84097
+        ],
+        [
+          41.31352,
+          -111.84121
+        ],
+        [
+          41.31356,
+          -111.84144
+        ],
+        [
+          41.31359,
+          -111.84161
+        ],
+        [
+          41.3136,
+          -111.84171
+        ],
+        [
+          41.31369,
+          -111.8422
+        ],
+        [
+          41.31371,
+          -111.84232
+        ],
+        [
+          41.31374,
+          -111.84247
+        ],
+        [
+          41.31381,
+          -111.84277
+        ],
+        [
+          41.31384,
+          -111.84288
+        ],
+        [
+          41.31387,
+          -111.84301
+        ],
+        [
+          41.31391,
+          -111.84312
+        ],
+        [
+          41.3141,
+          -111.84372
+        ],
+        [
+          41.31413,
+          -111.84383
+        ],
+        [
+          41.3142,
+          -111.844
+        ],
+        [
+          41.31426,
+          -111.84415
+        ],
+        [
+          41.31435,
+          -111.84436
+        ],
+        [
+          41.31444,
+          -111.84456
+        ],
+        [
+          41.3145,
+          -111.8447
+        ],
+        [
+          41.31477,
+          -111.84528
+        ],
+        [
+          41.31489,
+          -111.84551
+        ],
+        [
+          41.3149,
+          -111.84553
+        ],
+        [
+          41.31502,
+          -111.84575
+        ],
+        [
+          41.31519,
+          -111.84606
+        ],
+        [
+          41.31549,
+          -111.84656
+        ],
+        [
+          41.31587,
+          -111.84722
+        ],
+        [
+          41.31594,
+          -111.84732
+        ],
+        [
+          41.31596,
+          -111.84737
+        ],
+        [
+          41.31612,
+          -111.84764
+        ],
+        [
+          41.31622,
+          -111.8478
+        ],
+        [
+          41.31645,
+          -111.84819
+        ],
+        [
+          41.31666,
+          -111.84855
+        ],
+        [
+          41.31679,
+          -111.84878
+        ],
+        [
+          41.31692,
+          -111.84901
+        ],
+        [
+          41.31702,
+          -111.8492
+        ],
+        [
+          41.31712,
+          -111.8494
+        ],
+        [
+          41.31721,
+          -111.84956
+        ],
+        [
+          41.3173,
+          -111.84975
+        ],
+        [
+          41.31734,
+          -111.84984
+        ],
+        [
+          41.31747,
+          -111.85015
+        ],
+        [
+          41.31749,
+          -111.85017
+        ],
+        [
+          41.31755,
+          -111.85032
+        ],
+        [
+          41.31761,
+          -111.85046
+        ],
+        [
+          41.31776,
+          -111.85088
+        ],
+        [
+          41.31782,
+          -111.85105
+        ],
+        [
+          41.3179,
+          -111.85129
+        ],
+        [
+          41.31795,
+          -111.85148
+        ],
+        [
+          41.31803,
+          -111.85179
+        ],
+        [
+          41.31809,
+          -111.85197
+        ],
+        [
+          41.31817,
+          -111.85226
+        ],
+        [
+          41.31832,
+          -111.85273
+        ],
+        [
+          41.31836,
+          -111.85285
+        ],
+        [
+          41.31843,
+          -111.85306
+        ],
+        [
+          41.31846,
+          -111.85314
+        ],
+        [
+          41.3185,
+          -111.85326
+        ],
+        [
+          41.31856,
+          -111.85342
+        ],
+        [
+          41.31862,
+          -111.85356
+        ],
+        [
+          41.31867,
+          -111.85368
+        ],
+        [
+          41.31874,
+          -111.85383
+        ],
+        [
+          41.3188,
+          -111.85395
+        ],
+        [
+          41.31883,
+          -111.85402
+        ],
+        [
+          41.31887,
+          -111.85411
+        ],
+        [
+          41.31893,
+          -111.85424
+        ],
+        [
+          41.31899,
+          -111.85435
+        ],
+        [
+          41.31909,
+          -111.85454
+        ],
+        [
+          41.31918,
+          -111.85471
+        ],
+        [
+          41.31925,
+          -111.85485
+        ],
+        [
+          41.31932,
+          -111.85497
+        ],
+        [
+          41.3194,
+          -111.85514
+        ],
+        [
+          41.3195,
+          -111.85531
+        ],
+        [
+          41.31954,
+          -111.85538
+        ],
+        [
+          41.31963,
+          -111.85555
+        ],
+        [
+          41.31974,
+          -111.85575
+        ],
+        [
+          41.31979,
+          -111.85584
+        ],
+        [
+          41.31982,
+          -111.8559
+        ],
+        [
+          41.31986,
+          -111.85597
+        ],
+        [
+          41.3199,
+          -111.85605
+        ],
+        [
+          41.31992,
+          -111.85609
+        ],
+        [
+          41.32,
+          -111.85624
+        ],
+        [
+          41.3201,
+          -111.85641
+        ],
+        [
+          41.32015,
+          -111.85651
+        ],
+        [
+          41.32023,
+          -111.85666
+        ],
+        [
+          41.32028,
+          -111.85677
+        ],
+        [
+          41.32034,
+          -111.85688
+        ],
+        [
+          41.32041,
+          -111.85701
+        ],
+        [
+          41.32049,
+          -111.85715
+        ],
+        [
+          41.32064,
+          -111.85745
+        ],
+        [
+          41.32079,
+          -111.85773
+        ],
+        [
+          41.32098,
+          -111.85806
+        ],
+        [
+          41.32111,
+          -111.8583
+        ],
+        [
+          41.32121,
+          -111.85851
+        ],
+        [
+          41.32135,
+          -111.85876
+        ],
+        [
+          41.32156,
+          -111.85917
+        ],
+        [
+          41.32167,
+          -111.85936
+        ],
+        [
+          41.32171,
+          -111.85946
+        ],
+        [
+          41.32182,
+          -111.85966
+        ],
+        [
+          41.32193,
+          -111.85986
+        ],
+        [
+          41.32213,
+          -111.86024
+        ],
+        [
+          41.32234,
+          -111.86063
+        ],
+        [
+          41.32256,
+          -111.86104
+        ],
+        [
+          41.32276,
+          -111.8614
+        ],
+        [
+          41.32292,
+          -111.86169
+        ],
+        [
+          41.32295,
+          -111.86176
+        ],
+        [
+          41.32298,
+          -111.8618
+        ],
+        [
+          41.32303,
+          -111.8619
+        ],
+        [
+          41.32322,
+          -111.86225
+        ],
+        [
+          41.32341,
+          -111.86261
+        ],
+        [
+          41.32358,
+          -111.86293
+        ],
+        [
+          41.32371,
+          -111.86312
+        ],
+        [
+          41.32382,
+          -111.86328
+        ],
+        [
+          41.32392,
+          -111.8634
+        ],
+        [
+          41.32403,
+          -111.86349
+        ],
+        [
+          41.32415,
+          -111.86358
+        ],
+        [
+          41.32426,
+          -111.86365
+        ],
+        [
+          41.32439,
+          -111.86372
+        ],
+        [
+          41.32447,
+          -111.86375
+        ],
+        [
+          41.32455,
+          -111.86379
+        ],
+        [
+          41.3246,
+          -111.86379
+        ],
+        [
+          41.32468,
+          -111.8638
+        ],
+        [
+          41.32474,
+          -111.8638
+        ],
+        [
+          41.32478,
+          -111.8638
+        ],
+        [
+          41.32492,
+          -111.86381
+        ],
+        [
+          41.3252,
+          -111.86381
+        ],
+        [
+          41.32553,
+          -111.86381
+        ],
+        [
+          41.32568,
+          -111.8638
+        ],
+        [
+          41.3258,
+          -111.86381
+        ],
+        [
+          41.32597,
+          -111.86381
+        ],
+        [
+          41.32606,
+          -111.86381
+        ],
+        [
+          41.32613,
+          -111.86381
+        ],
+        [
+          41.32629,
+          -111.86381
+        ],
+        [
+          41.3268,
+          -111.86382
+        ],
+        [
+          41.32732,
+          -111.86382
+        ],
+        [
+          41.3278,
+          -111.86382
+        ],
+        [
+          41.328,
+          -111.86382
+        ],
+        [
+          41.32839,
+          -111.86383
+        ],
+        [
+          41.3286,
+          -111.86383
+        ],
+        [
+          41.32882,
+          -111.86383
+        ],
+        [
+          41.32911,
+          -111.86383
+        ],
+        [
+          41.32936,
+          -111.86383
+        ],
+        [
+          41.3296,
+          -111.86384
+        ],
+        [
+          41.32964,
+          -111.86385
+        ],
+        [
+          41.32968,
+          -111.86385
+        ],
+        [
+          41.3297,
+          -111.86385
+        ],
+        [
+          41.32975,
+          -111.86386
+        ],
+        [
+          41.32979,
+          -111.86386
+        ],
+        [
+          41.32984,
+          -111.86385
+        ],
+        [
+          41.32995,
+          -111.86385
+        ],
+        [
+          41.33,
+          -111.86385
+        ],
+        [
+          41.33035,
+          -111.86386
+        ],
+        [
+          41.33045,
+          -111.86385
+        ],
+        [
+          41.33079,
+          -111.86385
+        ],
+        [
+          41.3313,
+          -111.86384
+        ],
+        [
+          41.33189,
+          -111.86384
+        ],
+        [
+          41.33225,
+          -111.86384
+        ],
+        [
+          41.33243,
+          -111.86384
+        ],
+        [
+          41.33254,
+          -111.86384
+        ],
+        [
+          41.33263,
+          -111.86384
+        ],
+        [
+          41.33297,
+          -111.86383
+        ],
+        [
+          41.33319,
+          -111.86383
+        ],
+        [
+          41.3333,
+          -111.86383
+        ],
+        [
+          41.33337,
+          -111.86384
+        ],
+        [
+          41.33342,
+          -111.86392
+        ],
+        [
+          41.33345,
+          -111.864
+        ],
+        [
+          41.33346,
+          -111.8641
+        ],
+        [
+          41.33347,
+          -111.86419
+        ],
+        [
+          41.33347,
+          -111.86428
+        ],
+        [
+          41.33347,
+          -111.86442
+        ],
+        [
+          41.33347,
+          -111.86461
+        ],
+        [
+          41.33347,
+          -111.86473
+        ],
+        [
+          41.33346,
+          -111.86493
+        ],
+        [
+          41.33345,
+          -111.86546
+        ],
+        [
+          41.33345,
+          -111.86585
+        ],
+        [
+          41.33345,
+          -111.86653
+        ],
+        [
+          41.33345,
+          -111.8669
+        ],
+        [
+          41.33345,
+          -111.8672
+        ],
+        [
+          41.33345,
+          -111.86752
+        ],
+        [
+          41.33345,
+          -111.86767
+        ],
+        [
+          41.33345,
+          -111.86776
+        ],
+        [
+          41.33345,
+          -111.86785
+        ],
+        [
+          41.33345,
+          -111.86792
+        ],
+        [
+          41.33345,
+          -111.86799
+        ],
+        [
+          41.33345,
+          -111.86811
+        ],
+        [
+          41.33345,
+          -111.86825
+        ],
+        [
+          41.33346,
+          -111.86835
+        ],
+        [
+          41.33346,
+          -111.86846
+        ],
+        [
+          41.33346,
+          -111.86857
+        ],
+        [
+          41.33345,
+          -111.86865
+        ],
+        [
+          41.33345,
+          -111.86872
         ]
       ]
     },
@@ -14330,9 +19787,9 @@
       "name": "I-15 Ogden (12th St)",
       "current_speed": 22,
       "free_flow_speed": 35,
-      "current_travel_time": 384,
-      "free_flow_travel_time": 236,
-      "confidence": 0.953604,
+      "current_travel_time": 374,
+      "free_flow_travel_time": 240,
+      "confidence": 0.986336,
       "road_closure": false,
       "coordinates": [
         [
@@ -14860,10 +20317,10 @@
     {
       "id": "i15_2700_n",
       "name": "I-15 Pleasant View (2700 N)",
-      "current_speed": 29,
-      "free_flow_speed": 35,
-      "current_travel_time": 132,
-      "free_flow_travel_time": 107,
+      "current_speed": 24,
+      "free_flow_speed": 36,
+      "current_travel_time": 156,
+      "free_flow_travel_time": 105,
       "confidence": 0.98,
       "road_closure": false,
       "coordinates": [
