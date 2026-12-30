@@ -3,23 +3,28 @@
  * Hosted at: https://ogdenvalleyoutdoors.github.io/ovo-content/assets/js/ovo-config.js
  */
 
-const OVO_CONFIG_VERSION = "2026.12.29";
+const OVO_CONFIG_VERSION = "2026.12.29b";
 const OVO_BASE_URL = "https://ogdenvalleyoutdoors.github.io/ovo-content";
 const OVO_SITE_URL = "https://ogdenvalleyoutdoors.com";
 
 /**
- * Live telemetry, webcams, routing, and sponsor endpoints
+ * Live telemetry, webcams, routing, map layers, and sponsor endpoints
  */
 const OVO_FEEDS = {
   // Core (Year-Round)
   udot: `${OVO_BASE_URL}/data/core/udot.json`,
   webcams: `${OVO_BASE_URL}/data/core/webcams.json`,
   sponsors: `${OVO_BASE_URL}/data/core/sponsors.json`,
+  mapConfig: `${OVO_BASE_URL}/data/core/map-config.json`,
   routes: `${OVO_BASE_URL}/data/core/routes.json`,
   directions: `${OVO_BASE_URL}/data/core/directions.json`,
+  water: `${OVO_BASE_URL}/data/core/water.json`,
+  trafficAadt: `${OVO_BASE_URL}/data/core/traffic-aadt.json`,
 
-  // Winter Live Conditions
+  // Winter Live Conditions & Layers
   liveWinter: `${OVO_BASE_URL}/data/winter/live-winter.json`,
+  skiOverrides: `${OVO_BASE_URL}/data/winter/ski-overrides.json`,
+  pistes: `${OVO_BASE_URL}/data/winter/pistes.json`,
 
   // Summer Live Hydrology & Overrides
   liveSummer: `${OVO_BASE_URL}/data/summer/live-summer.json`,
