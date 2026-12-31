@@ -1,5 +1,23 @@
 {
-  "advisories": [],
-  "trail_alerts": [],
-  "ramp_overrides": {}
+  "updated_by": "ovo_publisher",
+  "pineview": {
+    "water_temp_f": null,
+    "algae_advisory": "None",
+    "note": ""
+  },
+  "causey": {
+    "water_temp_f": null,
+    "note": "Non-motorized only (paddleboards, kayaks, canoes)."
+  },
+  "facility_status": {
+    "port_ramp": { "status": "Seasonal", "note": "" },
+    "anderson_cove": { "status": "Seasonal", "note": "" },
+    "cemetery_point": { "status": "Seasonal", "note": "" },
+    "windsurfer_beach": { "status": "Open", "note": "" }
+  },
+  "trail_status": {
+    "tr_wheeler_creek": { "status": "Auto", "note": "" },
+    "tr_green_pond": { "status": "Auto", "note": "" },
+    "tr_north_fork_gates": { "status": "Auto", "note": "" }
+  }
 }
