@@ -1,23 +1,23 @@
 {
-  "updated_utc": "2027-01-01T21:20:59.585472+00:00",
+  "updated_utc": "2027-01-01T21:40:44.871726+00:00",
   "pineview": {
-    "air_temp_f": null,
-    "wind_mph": null,
-    "wind_gusts_mph": null,
-    "wind_dir_deg": null,
-    "uv_index": null,
+    "air_temp_f": 47.0,
+    "wind_mph": 10.6,
+    "wind_gusts_mph": 17.9,
+    "wind_dir_deg": 86,
+    "uv_index": 1.95,
     "water_temp_f": null,
     "algae_advisory": "None",
     "note": ""
   },
   "rivers": {
     "south_fork_ogden_cfs": 34.3,
-    "south_fork_ogden_updated": "2027-01-01T12:15:00.000-07:00",
+    "south_fork_ogden_updated": "2027-01-01T13:15:00.000-07:00",
     "usgs_site": "10137500"
   },
   "trails": {
-    "rain_48h_in": 0.0,
-    "mud_risk": "Low (Dry)",
+    "rain_48h_in": 0.37,
+    "mud_risk": "Moderate (Soft / Tacky)",
     "overrides": {
       "tr_wheeler_creek": {
         "status": "Auto",
