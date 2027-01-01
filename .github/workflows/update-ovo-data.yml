@@ -1,10 +1,18 @@
-name: Update OVO Core & Winter Data
+name: Update OVO Core, Winter & Summer Data
 
 on:
   workflow_dispatch:
     inputs:
       skip_winter:
         description: "Skip winter resort/SNOTEL scrapes (UDOT & TomTom only)"
+        required: false
+        default: "false"
+        type: choice
+        options:
+          - "false"
+          - "true"
+      skip_summer:
+        description: "Skip summer Pineview/USGS/trail scrapes"
         required: false
         default: "false"
         type: choice
@@ -43,13 +51,17 @@ jobs:
           SKIP_WINTER: ${{ inputs.skip_winter || 'false' }}
         run: python scripts/update_ovo_data.py
 
+      - name: Run Summer fetcher
+        if: ${{ inputs.skip_summer != 'true' }}
+        run: python scripts/update_summer_data.py
+
       - name: Commit updated JSON
         run: |
           git config user.name "OVO Data Bot"
           git config user.email "actions@github.com"
-          git add data/core/udot.json data/winter/live-winter.json
+          git add data/core/udot.json data/winter/live-winter.json data/summer/live-summer.json
           if ! git diff --staged --quiet; then
-            git commit -m "Update live UDOT & winter data"
+            git commit -m "Update live UDOT, winter & summer data"
             git pull --rebase
             git push
           fi
