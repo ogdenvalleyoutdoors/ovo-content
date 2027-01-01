@@ -1,11 +1,11 @@
 {
-  "updated_utc": "2027-01-01T23:01:31.360186+00:00",
+  "updated_utc": "2027-01-01T23:20:51.207656+00:00",
   "pineview": {
-    "air_temp_f": 43.4,
-    "wind_mph": 7.6,
-    "wind_gusts_mph": 12.5,
-    "wind_dir_deg": 67,
-    "uv_index": 0.7,
+    "air_temp_f": 43.1,
+    "wind_mph": 7.2,
+    "wind_gusts_mph": 13.2,
+    "wind_dir_deg": 65,
+    "uv_index": 0.55,
     "water_temp_f": null,
     "algae_advisory": "None",
     "note": ""
