@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2027-01-01T00:18:31.093799+00:00",
+  "updated_utc": "2027-01-01T00:20:41.837473+00:00",
   "pineview": {
     "air_temp_f": 38.7,
     "wind_mph": 7.0,
@@ -11,8 +11,8 @@
     "note": ""
   },
   "rivers": {
-    "south_fork_ogden_cfs": 24.4,
-    "south_fork_ogden_updated": "2026-12-31T14:15:00.000-07:00",
+    "south_fork_ogden_cfs": 25.1,
+    "south_fork_ogden_updated": "2026-12-31T16:15:00.000-07:00",
     "usgs_site": "10137500"
   },
   "trails": {

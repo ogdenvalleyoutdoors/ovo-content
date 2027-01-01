@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2027-01-01T00:18:13.147120+00:00",
+  "updated_utc": "2027-01-01T00:20:17.470103+00:00",
   "udot": {
     "cameras": [
       {
@@ -8575,7 +8575,7 @@
         "is_full_closure": false,
         "lat": 41.1398811340332,
         "lon": -112.061683654785,
-        "last_updated": 1798762595
+        "last_updated": 1798762715
       },
       {
         "id": 37264,
@@ -8588,7 +8588,7 @@
         "is_full_closure": false,
         "lat": 40.7536087036133,
         "lon": -111.57202911377,
-        "last_updated": 1798762595
+        "last_updated": 1798762715
       },
       {
         "id": 37356,
@@ -8601,7 +8601,7 @@
         "is_full_closure": false,
         "lat": 41.1846084594727,
         "lon": -112.011108398438,
-        "last_updated": 1798762595
+        "last_updated": 1798762715
       },
       {
         "id": 37551,
@@ -8614,7 +8614,7 @@
         "is_full_closure": false,
         "lat": 40.9791374206543,
         "lon": -111.898040771484,
-        "last_updated": 1798762595
+        "last_updated": 1798762715
       },
       {
         "id": 37552,
@@ -8627,7 +8627,7 @@
         "is_full_closure": false,
         "lat": 40.9654884338379,
         "lon": -111.890907287598,
-        "last_updated": 1798762595
+        "last_updated": 1798762715
       },
       {
         "id": 38315,
@@ -8640,7 +8640,7 @@
         "is_full_closure": false,
         "lat": 41.0032272338867,
         "lon": -111.92830657959,
-        "last_updated": 1798762595
+        "last_updated": 1798762715
       },
       {
         "id": 38319,
@@ -8653,7 +8653,7 @@
         "is_full_closure": false,
         "lat": 40.9887390136719,
         "lon": -111.901420593262,
-        "last_updated": 1798762595
+        "last_updated": 1798762715
       },
       {
         "id": 38320,
@@ -8666,7 +8666,7 @@
         "is_full_closure": false,
         "lat": 40.9921798706055,
         "lon": -111.903396606445,
-        "last_updated": 1798762595
+        "last_updated": 1798762715
       },
       {
         "id": 38332,
@@ -8679,7 +8679,7 @@
         "is_full_closure": false,
         "lat": 40.9791374206543,
         "lon": -111.898040771484,
-        "last_updated": 1798762595
+        "last_updated": 1798762715
       },
       {
         "id": 39014,
@@ -8692,7 +8692,7 @@
         "is_full_closure": false,
         "lat": 41.2544212341309,
         "lon": -111.85994720459,
-        "last_updated": 1798762595
+        "last_updated": 1798762715
       },
       {
         "id": 39113,
@@ -8705,7 +8705,7 @@
         "is_full_closure": false,
         "lat": 41.1372184753418,
         "lon": -111.862312316895,
-        "last_updated": 1798762595
+        "last_updated": 1798762715
       },
       {
         "id": 39247,
@@ -8718,7 +8718,7 @@
         "is_full_closure": false,
         "lat": 41.1396598815918,
         "lon": -111.853317260742,
-        "last_updated": 1798762595
+        "last_updated": 1798762715
       },
       {
         "id": 39534,
@@ -8731,7 +8731,7 @@
         "is_full_closure": false,
         "lat": 40.9892196655273,
         "lon": -111.905921936035,
-        "last_updated": 1798762595
+        "last_updated": 1798762715
       },
       {
         "id": 40967,
@@ -8757,7 +8757,7 @@
         "is_full_closure": false,
         "lat": 41.1835403442383,
         "lon": -112.014419555664,
-        "last_updated": 1798762595
+        "last_updated": 1798762715
       },
       {
         "id": 41147,
@@ -8770,7 +8770,7 @@
         "is_full_closure": false,
         "lat": 41.175121307373,
         "lon": -112.009948730469,
-        "last_updated": 1798762595
+        "last_updated": 1798762715
       },
       {
         "id": 41548,
@@ -8796,7 +8796,7 @@
         "is_full_closure": false,
         "lat": 40.4134902954102,
         "lon": -111.869277954102,
-        "last_updated": 1798762595
+        "last_updated": 1798762715
       },
       {
         "id": 41725,
@@ -8809,7 +8809,7 @@
         "is_full_closure": false,
         "lat": 40.4140167236328,
         "lon": -111.869079589844,
-        "last_updated": 1798762595
+        "last_updated": 1798762715
       },
       {
         "id": 41781,
@@ -8831,11 +8831,11 @@
     {
       "id": "ogden_canyon",
       "name": "Ogden Canyon (SR-39)",
-      "current_speed": 40,
-      "free_flow_speed": 40,
-      "current_travel_time": 448,
-      "free_flow_travel_time": 448,
-      "confidence": 1,
+      "current_speed": 35,
+      "free_flow_speed": 39,
+      "current_travel_time": 503,
+      "free_flow_travel_time": 455,
+      "confidence": 0.870977,
       "road_closure": false,
       "coordinates": [
         [
@@ -19803,11 +19803,11 @@
     {
       "id": "i15_12th_st",
       "name": "I-15 Ogden (12th St)",
-      "current_speed": 19,
-      "free_flow_speed": 35,
-      "current_travel_time": 448,
-      "free_flow_travel_time": 240,
-      "confidence": 0.913788,
+      "current_speed": 28,
+      "free_flow_speed": 37,
+      "current_travel_time": 299,
+      "free_flow_travel_time": 228,
+      "confidence": 0.912647,
       "road_closure": false,
       "coordinates": [
         [
