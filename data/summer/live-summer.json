@@ -1,18 +1,18 @@
 {
-  "updated_utc": "2026-12-31T20:48:42.902371+00:00",
+  "updated_utc": "2027-01-01T00:18:31.093799+00:00",
   "pineview": {
-    "air_temp_f": 38.4,
-    "wind_mph": 3.2,
-    "wind_gusts_mph": 17.2,
-    "wind_dir_deg": 47,
-    "uv_index": 0.6,
+    "air_temp_f": 38.7,
+    "wind_mph": 7.0,
+    "wind_gusts_mph": 8.9,
+    "wind_dir_deg": 41,
+    "uv_index": 0.0,
     "water_temp_f": null,
     "algae_advisory": "None",
     "note": ""
   },
   "rivers": {
     "south_fork_ogden_cfs": 24.4,
-    "south_fork_ogden_updated": "2026-12-31T12:15:00.000-07:00",
+    "south_fork_ogden_updated": "2026-12-31T14:15:00.000-07:00",
     "usgs_site": "10137500"
   },
   "trails": {
