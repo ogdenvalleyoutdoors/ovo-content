@@ -1,10 +1,10 @@
 {
-  "updated_utc": "2027-01-02T06:40:43.793586+00:00",
+  "updated_utc": "2027-01-02T07:00:50.675733+00:00",
   "pineview": {
     "air_temp_f": 38.6,
-    "wind_mph": 8.2,
-    "wind_gusts_mph": 10.7,
-    "wind_dir_deg": 70,
+    "wind_mph": 8.8,
+    "wind_gusts_mph": 11.4,
+    "wind_dir_deg": 74,
     "uv_index": 0.0,
     "water_temp_f": null,
     "algae_advisory": "None",
@@ -16,8 +16,8 @@
     "usgs_site": "10137500"
   },
   "trails": {
-    "rain_48h_in": 0.37,
-    "mud_risk": "Moderate (Soft / Tacky)",
+    "rain_48h_in": 0.52,
+    "mud_risk": "High (Muddy \u2014 Avoid Clay Trails)",
     "overrides": {
       "tr_wheeler_creek": {
         "status": "Auto",
